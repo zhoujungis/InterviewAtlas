@@ -1,6 +1,6 @@
 # 拼多多 · 算法/AI
 
-> 共 **67** 条 ｜ [返回总目录](../../README.md)
+> 共 **68** 条 ｜ [返回总目录](../../README.md)
 
 ---
 
@@ -1077,6 +1077,31 @@
 
 ---
 
+## pdd agent二面
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2026-09-04 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/f5e7351df8364147ac8da085b99d9d18)
+
+🕐面试时间：8.25 40min
+❓面试问题：
+
+项目&基础
+1. Agent怎么实现不同任务的隔离？
+2. Agent如何保证分析、输出结果准确性？
+3. Agent评测体系，测试用例覆盖范围？
+4. 完整业务流讲一下
+5. LangChain与LangGraph核心区别？
+6. 使用什么Agent开发框架，自研框架和开源框架差异？
+
+手撕
+线程安全的LRU
+
+🙌面试感想：没有硬八股还是很友好的，抓住面试官问题和项目的结合点先说原理再说应用。
+ps 这个牛客发动态编辑器怎么这么难用，看不到下面的文字呀！
+
+ #发面经攒人品# #秋招面试记录#
+
+---
+
 ## 拼多多 大模型算法 二面
 
 来源：牛客网 ｜ 类型：面经 ｜ 发布：2026-09-01 ｜ [原文链接](https://www.nowcoder.com/discuss/924420940409081856)
@@ -2081,22 +2106,12 @@ def union(self, x, y):
 
 ---
 
-## 拼多多产品管培面经
+## 拼多多算法凉
 
-来源：牛客网 ｜ 类型：面经 ｜ 发布：2025-10-28 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/2ddc79014b3644deb086fcc207e8094f)
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2025-10-14 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/e365f0d96e0246d3a34fa9b7f5489845)
 
-1.你负责优化一个电商平台的C端用户购物车功能，用户反馈购物车加载慢且容易丢失物品。请描述你的分析和优化方案过程，
-2.在B端商家管理后台中，如何通过用户行为数据发现潜在痛点，并提出一个创新的产品功能来提升商家运营效率?
-3.描述一个你参与过的项目中，面对跨部门(如技术和设计)意见分歧时，你如何推动协作并确保项目落地?
-4.针对电商平台的社交分享功能(类似于拼多多的拼团)，如何分析C端用户需求并设计一个新迭代方案来提升分享转化率?
-5.假设你发现平台数据表明用户留存率下降，如何通过主动洞察提出一个产品创新解决方案，并推动其上线?
-6.在B端产品中，如何设计一个库存管理系统来满足多商家需求，并通过数据分析持续优化?
-7.描述一个项目中，你如何与设计团队协作设计一个C端用户界面改进方案，并确保其符合用户需求?
-8.针对电商平台的推荐算法，如何通过用户数据分析发现问题，并提出一个创新的个性化推荐功能?
-9.在产品项目中，面对多个竞品功能(如淘宝的直播 vs 京东的闪购)，你如何从业务视角选择并设计一个适合平台的独特卖点?
-10.假设你负责一个B/C端融合的项目(如商家端工具影响用户端体验)，如何分析需求冲突并提出解决方案?
-11.描述一个你独立推动的产品迭代项目，从发现问题到落地全过程，并强调数据驱动的部分。
-12.在电商场景下，如何通过用户路径数据分析优化 checkout流程，并设计一个减少弃单的创新机制?
+PDD二面
+聊了三十分钟项目，无八股，开始手撕，面试官非常nice，然后就卡住了，手撕死活想不出来 啊啊啊啊
 
 ---
 
@@ -3093,6 +3108,77 @@ true
 
 ---
 
+## 核心技巧！如何应对面试笔试环节中的算法题？
+
+来源：掘金 ｜ 类型：面经 ｜ 发布：2021-06-19 ｜ [原文链接](https://juejin.cn/post/6975417288157724703)
+
+本文始发于公众号：Coder梁，欢迎关注
+
+ 
+ 大家好，最近快到校招季了，今天和大家聊聊招聘环节当中很多人头疼的做题环节。
+
+ 很多人以为做题只会在笔试题当中出现，其实不然，不仅笔试，面试的时候同样会遇到。面试官当场给你出一道题然后在你一个链接，打开是一个编辑器，让你在编辑器当中现场写出解法的代码来。不仅你写代码的时候面试官会全程盯着，而且在你写完之后还会现场给你捉bug，给你指出你做法当中有问题的地方。很多人本来面试就紧张，加上题目往往没有准备出乎意料，当场就蒙住了脑子里一片空白。我想很多同学应该都有类似的经历。
+
+ 今天呢，这篇文章就和大家聊聊这个话题，跟大家分享一下，我们应该如何准备这些做题环节。
+
+ 出题范围
+
+ 首先我们第一个要做的就是搞清楚面试和笔试的出题范围，一般来说正规公司尤其是大公司的出题范围往往都是固定的，甚至会有一个对应的题库，即使是不同的面试官也会遇到类似的问题。即使问题不一样，至少方向或者是考察的点都是相通的，因此就和考前需要老师划重点一样，我们在面试和笔试之前也同样需要提前准备。其中最重要的一项就是搞清楚出题范围。
+
+ 出题范围怎么搞呢？其实很简单，就是借助发达的互联网，我们可以找到很多和企业以及面试相关的信息。
+
+ 最简单的方法就是去找企业面试或笔试的题库，有同学估计要笑了，这怎么可能会有题库，这些公司是傻么，还会把题目放出来？公司的确不傻，但是耐不住面试的求职者会进行整理啊。而且也有像是牛客网这样的官方机构和企业进行合作，虽然分享了一些内部的笔试或者是面试题，但是这也同样吸引到了更多的求职者，另外学生提前进行了刷题做了准备，有了较好的面试表现，企业也就更容易找到人，要知道国内的公司往往都是非常缺人的，所以他们很乐意做这样的分享。
+
+ 在我之前的文章当中曾经写过很多字节跳动、拼多多的校招笔试题的题解，相信看过的同学都应该有映像。如果没有看过也没有关系，相关的资料在牛客网当中很多，都是免费的，大家自行获取就是。
+
+ 牛客网虽好但也不是万能的，你可能又要问了，如果我要面试的企业的题目牛客网没有收入怎么办？
+
+ 也很好办，可以利用搜索引擎进行搜索。只要是有一定规模的公司，肯定都已经有过不少求职者，保不齐就有一些把面试的一些信息分享在了一些地方。
+
+ 比如我拿同花顺来举个例子，同花顺是杭州的一家互联网金融公司，相对不是那么有名，在牛客网里就没有收录对应的题目。但是当我谷歌搜索关键词“同花顺 笔试题”之后，很容易就能找到一些关键信息。
+
+ 
+
+ 多看几个，很容易就能找到一些原题。即使我们在面试或者是笔试的时候不会刚好遇到同样的题目，但至少确定一下考察的范围和题目的难度是完全没有任何问题的。
+
+ 有同学可能又要问了，如果我要面试的公司规模特别小，网上一点信息也找不到该怎么办？
+
+ 这种情况也不用慌，既然网上找不到信息，那么我们就按照常规的准备流程准备就行了，也就是LeetCode + 剑指offer的组合。LeetCode前300题刷完或者是把剑指offer啃完，基本上算法类的笔试题都不成问题。因为面试不是炫技，本身就不会考察太难的算法，我面了这么多家公司，基本上难度没有超过LeetCode Hard的。偶尔几次LeetCode Hard难度的问题还是看在我有ACM获奖经历才问的。
+
+ 熟悉白板编程
+
+ 说到面试和笔试前的准备，很多人能想到的就只有刷题，刷题固然是必须的，但还有另外一样需要我们好好准备的就是白板编程。
+
+ 因为面试或者是笔试的时候，考察的并不仅仅是你能不能想出解法把代码写出来，你的代码风格和代码质量同样重要。另外一点是白板编程本身就是一个考验，因为现在IDE的代码补全功能太好用了，很多人离开IDE甚至都不太会编程了。可能不记得main函数的传参，或者是不记得遵守一些规范等等。这些虽然都是小的细节，但在面试的时候就是会影响评价的，所以千万不能放松警惕。
+
+ 我有一次在面试的时候，候选人虽然把解法写出来了，但是写的代码又臭又长，可读性非常差。更过分的是，他居然连main函数都名字都写错了，写成了mian，既不记得return 0，也不记得using namespace。看得出来他之前做了很充分的准备，但就是因为这些小细节，让我们对他的代码能力有了怀疑，最终没给他通过。
+
+ 还有一点寻常很多人都不会意识到的就是代码风格，一些大牛在面试和笔试之前都会重温一下谷歌命名规范，就是为了在白板编程的时候不会踩雷。虽然国内的企业对于代码风格的要求没有那么严格，但是漂亮的代码风格一样是很大的加分项。相反，如果是很糟糕的代码风格一样会导致减分。
+
+ 所以我建议大家也能向大牛学习，能花一点时间熟悉一下正规的代码风格。像是什么用拼音给变量起名的事情就千万不要有了。
+
+ 思考策略
+
+ 最后，和大家聊聊我们拿到题目的时候思考的策略。
+
+ 很多同学由于没有准备以及紧张，拿到题目的瞬间就懵了，完全不知道应该怎么办，大脑也死机了。这样的情况一旦发生， 显然面试也就凉了一半了。
+
+ 所以第一件要做的事情就是稳住心态，千万不要慌。这个时候的一个技巧是先和面试官确认一下题意，一方面可以确定下一下自己理解的是否正确，以及一些题目的边界条件。另外一方面也可以缓解一下紧张的情绪。
+
+ 理解了题意之后，我们可以按照先易后难的方式。先把最容易想到的思路分享给面试官，有了最简单的思路之后，再围绕思路的缺陷或者是问题思考解决方法。比如说是复杂度太大了，还是有一些什么问题没有解决。这样你整个解题的过程就严格遵循了分析问题解决问题的思路，即使你最终没能想出解法，你的整个思考路径一样是非常有价值的。
+
+ 千万不能思维跳跃，所有的地方都推倒完了，然后卡在一个地方一直卡着。也不和面试官沟通，面试官都不知道你只差一点了，还以为你一点头绪都没有。另外，当你实在想不出来的时候也可以跟面试官交流和沟通，找他要一点提示也是可以的。千万不能埋头干想，一定要给出反馈和你思考的过程。某种程度上来说这个思考的过程和你的方法论比你最终的结果要重要得多。
+
+ 尾声
+
+ 无论是面试笔试还是白板编程， 虽然都有一些临场技巧，但最重要的其实不是临场的发挥而是前期的准备。我个人感觉前期的准备至少占80%以上，通过充分的准备，我甚至有押中过面试原题的经历。
+
+ 最后，祝愿大家都能好好准备，拿到心仪的offer。
+
+ 今天的文章就到这里，感谢大家的阅读，喜欢的话不要忘记三连。
+
+---
+
 ## #拼多多算法面经
 
 来源：牛客网 ｜ 类型：面经 ｜ 发布：2021-06-10 ｜ [原文链接](https://www.nowcoder.com/discuss/353158010426040320)
@@ -3265,173 +3351,6 @@ AUC
  pdd的算法做啥（图片搜索等） 
 
  pdd上班时间（11.11.6，周末加班工资）
-
----
-
-## 2020拼多多校招面经汇总贴
-
-来源：牛客网 ｜ 类型：面经 ｜ 发布：2020-08-22 ｜ [原文链接](https://www.nowcoder.com/discuss/353156809810714624)
-
-拼多多校招
-
- 为了方便今年校招的同学，收录了对2019年 & 2020年提前批拼多多校招的帖子。
-
- 一般情况，技术岗多多是两轮技术面+HR面，不排除加面的可能。
-
- 加面可能是因为：
-
- ①前面面试比较有缺陷，在考虑要不要收，重新多面一轮。
-
- ②前面面试比较优秀，加面来验证sp。
-
- 【就个人经验，一般来说，后一种情况出现的可能性更大。】
-
- 祝大家都能拿到好的offer。
-
- 面经汇总
-
- 【美团、拼多多、网易、华为、海康、字节跳动、360、旷视、远景、百度、阿里】非科班硕士转行互联网的秋招之路 https://www.nowcoder.com/discuss/351093 
-【拼多多、腾讯、百度、字节跳动】秋招总结(拼多多，腾讯，百度，字节) https://www.nowcoder.com/discuss/330264 
-【拼多多、腾讯】C++开发工程师面试题大合集（拼多多、腾讯） https://www.nowcoder.com/discuss/326720 
-【拼多多】拼多多一面视频面 https://www.nowcoder.com/discuss/314370 
-【拼多多】拼多多服务发端c++面经 10.12 https://www.nowcoder.com/discuss/304113 
-【拼多多、字节跳动、华为、网易互娱、360、依图面经】秋招总结及面经，回馈牛友，祝大家早日上岸 https://www.nowcoder.com/discuss/273803 
-【拼多多】拼多多远程一面二面hr面（攒人品，求offer） https://www.nowcoder.com/discuss/243143 
-【拼多多】8.3 拼多多 学霸批 已收到录取意向书 https://www.nowcoder.com/discuss/236126 
-【拼多多】拼多多学霸批二面凉经 https://www.nowcoder.com/discuss/229459 
-【拼多多】拼多多C++过的多吗 https://www.nowcoder.com/discuss/227280 
-【拼多多】拼多多PDD服务端开发二面 https://www.nowcoder.com/discuss/225813 
-【拼多多】拼多多学霸批服务端研发C++一面面经 https://www.nowcoder.com/discuss/224420 
-【拼多多】拼多多学霸批服务端开发一面凉经 https://www.nowcoder.com/discuss/222776 
-【拼多多】武汉拼多多服务端研发方向面经 https://www.nowcoder.com/discuss/220808 
-【拼多多】拼多多服务端研发工程师面经（C++方向） https://www.nowcoder.com/discuss/217106 
-【拼多多】拼多多服务端研发工程师面经（C++方向） https://www.nowcoder.com/discuss/217106 
-【蚂蚁金服、拼多多、字节】2019年蚂蚁金服、拼多多、字节社招面经Java岗 https://www.nowcoder.com/discuss/345694 
-【阿里、微软、字节跳动、依图、拼多多】记近三个月面试的经历（上海某日企两年经验 社招） https://www.nowcoder.com/discuss/345047 
-【字节跳动、拼多多】2019秋招历程，累，且累着。 https://www.nowcoder.com/discuss/344286 
-【美团、华为、百度、拼多多、祖龙娱乐】别让时间破碎了梦想，遇见未来不可思议的自己——秋招总结 https://www.nowcoder.com/discuss/331574 
-【字节跳动、阿里、腾讯、拼多多、晨星、BIGO、海康、哔哩哔哩、星环、有道、网易互娱、深信服、依图、招银】面经+知识点+总结（2019.11） https://www.nowcoder.com/discuss/333012 
-【拼多多】拼多多 社招 java 一面面经 https://www.nowcoder.com/discuss/326871 
-【百度、腾讯、阿里、b站、拼多多、新浪、滴滴、爱奇艺、美团、京东、快手、陌陌、网易互联网、哈啰、猫眼、zoom、ThoughtWorks、Airbnb、IBM、Amazon、Moody's（穆迪）、电信云计算、浙商银行、招商银行（西安分行）、招行卡中心、招银网络、浦发银行、农行、银联、大疆、OPPO、顺丰、华为】个人秋招总结，附面经和私货（互联网、外企、银行） https://www.nowcoder.com/discuss/304038 
-【海康、携程、拼多多、顺丰、招银、穆迪科技】秋招Java面经 https://www.nowcoder.com/discuss/292497 
-【OPPO，字节跳动，网易云音乐，拼多多，百度，腾讯，华为，阿里】个人秋招总结，附面经。 https://www.nowcoder.com/discuss/278689 
-【拼多多】拼多多-寻梦计划-服务端-三次面试面经 https://www.nowcoder.com/discuss/274292 
-【拼多多】拼多多一面面经，秋招求offer! https://www.nowcoder.com/discuss/257205 
-【阿里，雷火，网易，拼多多】分享一些面经，及offer选择 https://www.nowcoder.com/discuss/244034 
-【拼多多】拼多多学霸批java一面、二面面经 https://www.nowcoder.com/discuss/235130 
-【拼多多多】拼多多三面面经，在线卑微 https://www.nowcoder.com/discuss/234130 
-【拼多多】拼多多服务端开发 https://www.nowcoder.com/discuss/229699 
-【拼多多】拼多多服务器开发二面，求求保佑过吧 https://www.nowcoder.com/discuss/229548 
-【拼多多】2020拼多多学霸批客户端开发岗面经 https://www.nowcoder.com/discuss/225694 
-【拼多多】拼多多服务端一二面 https://www.nowcoder.com/discuss/224651 
-【拼多多】PDD远程Java一面面经，积德积德 https://www.nowcoder.com/discuss/219666 
-【拼多多】拼多多服务端二面凉经 https://www.nowcoder.com/discuss/219486 
-【拼多多】拼多多学霸批服务端研发工程师面经 https://www.nowcoder.com/discuss/219391 
-【拼多多】拼多多Android一面做梦计划1h https://www.nowcoder.com/discuss/261784 
-【字节跳动、腾讯、阿里、顺丰、拼多多】会者定离 一期一祈 秋招再见 留下面试体验感谢牛客~~ https://www.nowcoder.com/discuss/296258 
-【拼多多】PDD寻梦批服务端面经 已收offercall 回馈社区 https://www.nowcoder.com/discuss/266139 
-【百度、阿里、腾讯、头条、美团、拼多多、有赞】写给想要入坑产品的同学 https://www.nowcoder.com/discuss/347940 
-【拼多多】拼多多社招增长产品经理面经 https://www.nowcoder.com/discuss/330146 
-【拼多多】前来还愿，拼多多产品上岸了（附带面经 https://www.nowcoder.com/discuss/314092 
-【拼多多】2020拼多多非技术面试 https://www.nowcoder.com/discuss/316861 
-【拼多多】拼多多单面面经 https://www.nowcoder.com/discuss/307041 
-【拼多多】拼多多产品面试体验-上海场 https://www.nowcoder.com/discuss/305436 
-【拼多多】拼多多长沙站产品岗一面凉经 https://www.nowcoder.com/discuss/283926 
-【拼多多】许愿男票pdd offer！(内附本小菜鸟的产品面经) https://www.nowcoder.com/discuss/273229 
-【拼多多】拼多多大数据研发面筋，发面筋攒人品求OC https://www.nowcoder.com/discuss/274366 
-【拼多多】PDD寻梦批服务端面经 已收offercall 回馈社区 https://www.nowcoder.com/discuss/266139 
-【拼多多】拼多多学霸批服务端面经+上岸记录 https://www.nowcoder.com/discuss/253011 
-【拼多多】武汉PDD开奖（服务端） https://www.nowcoder.com/discuss/237597 
-【拼多多】拼多多武汉场服务端开发二面凉经 https://www.nowcoder.com/discuss/220606 
-【拼多多】拼多多-服务端-上海现场面 3面凉经 https://www.nowcoder.com/discuss/216373 
-【拼多多】拼多多运营管培 第一次面经 希望有好运🙏🏻🙏🏻 https://www.nowcoder.com/discuss/316621 
-【腾讯、拼多多、滴滴出行、vivo】还愿牛客网！附腾讯、拼多多、滴滴面经 https://www.nowcoder.com/discuss/334682 
-【拼多多、快手】秋招复盘：希望有offer啊啊啊！ https://www.nowcoder.com/discuss/316728 
-【拼多多】拼多多前端面经 https://www.nowcoder.com/discuss/331611 
-【拼多多、酷家乐】秋招一把辛酸泪 https://www.nowcoder.com/discuss/331584 
-【拼多多】拼多多前端一面凉经（微信视频+在线ide） https://www.nowcoder.com/discuss/307932 
-【猫眼、拼多多、达观数据、英语流利说、达达、天壤智能、拍拍贷、米哈游、哔哩哔哩、阅文】两年半前端社招面经 https://www.nowcoder.com/discuss/306949 
-【阿里、腾讯、头条、拼多多、360、依图】Web前端面经 - 详细整理 https://www.nowcoder.com/discuss/296979 
-【网易、阿里、涂鸦科技、拼多多、蘑菇街、作业帮、字节跳动、京东、美团、腾讯、快手、小米】我的秋招算是结束了！ https://www.nowcoder.com/discuss/271323 
-【拼多多】拼多多前端感恩回馈 https://www.nowcoder.com/discuss/257575 
-【拼多多、蘑菇街、字节跳动】回馈牛友 面筋来了 https://www.nowcoder.com/discuss/239696 
-【拼多多】拼多多前端提前批二面凉凉 https://www.nowcoder.com/discuss/231017 
-【拼多多】拼多多 前端 一面面经 https://www.nowcoder.com/discuss/230495 
-【拼多多】pdd前端一面凉经 https://www.nowcoder.com/discuss/229361 
-【拼多多】拼多多一面 https://www.nowcoder.com/discuss/226855 
-【拼多多】武汉拼多多前端提前批一二面加hr面面经，凉凉 https://www.nowcoder.com/discuss/220490 
-【拼多多】拼多多2019提前批前端一面面经 https://www.nowcoder.com/discuss/218895 
-【拼多多】拼多多前端提前批一面(电话远程笔试)被榨干了真的一滴都没有了 https://www.nowcoder.com/discuss/218488 
-【拼多多】拼多多 前端 一面 2020提前批 https://www.nowcoder.com/discuss/218153 
-【拼多多】拼多多前端提前批一面面经秋招首战 https://www.nowcoder.com/discuss/215245 
-【字节跳动，拼多多，oppo,美团，网易】秋招面经汇总：头条，拼多多，oppo,美团，网易 https://www.nowcoder.com/discuss/290722 
-【阿里、腾讯、美团、拼多多、华为、网易游戏、滴滴、网易严选、小米、京东】面经分享 数据开发/数据研发/数据分析 https://www.nowcoder.com/discuss/338699 
-【美团、经纬恒润、拼多多、京东、浦发】数据分析菜鸡的秋招终于上岸了 https://www.nowcoder.com/discuss/336061 
-【美团、小米、阿里、网易、字节、顺丰】2020秋招数据分析面经--阿里字节美团拼多多网易等 https://www.nowcoder.com/discuss/335280 
-【拼多多】拼多多数据分析面经（提前批） https://www.nowcoder.com/discuss/314968 
-【拼多多、美团、58、滴滴】秋招总结+数据分析面经 https://www.nowcoder.com/discuss/303308 
-【京东，美团，阿里，拼多多，vivo，滴滴】数据分析面经分享（京东，美团，阿里，拼多多，vivo，滴滴） https://www.nowcoder.com/discuss/294592 
-【拼多多】拼多多数据分析一面二面远程 https://www.nowcoder.com/discuss/257689 
-【拼多多】回馈牛客！ 拼多多意向书到手 岗位：数据分析师(学霸批) https://www.nowcoder.com/discuss/255218 
-【拼多多】拼多多 数据分析面经 https://www.nowcoder.com/discuss/250973 
-【拼多多】PDD数分学霸批面筋 https://www.nowcoder.com/discuss/249604 
-【拼多多】拼多多数据分析面经（学霸批） https://www.nowcoder.com/discuss/245997 
-【拼多多】拼多多 数据分析凉面一篇 https://www.nowcoder.com/discuss/235361 
-【拼多多】拼多多数据分析二面凉经 https://www.nowcoder.com/discuss/234342 
-【拼多多】拼多多数据分析师一二面面经，交流 https://www.nowcoder.com/discuss/228882 
-【拼多多】拼多多：一二面 https://www.nowcoder.com/discuss/228722 
-【拼多多】拼多多学霸批数据分析面经 https://www.nowcoder.com/discuss/226925 
-【拼多多】拼多多数据分析 817北京现场面 面经分享 https://www.nowcoder.com/discuss/226713 
-【拼多多】拼多多数据分析师一面面经 https://www.nowcoder.com/discuss/223794 
-【拼多多】拼多多学霸批数据分析师一面凉经 https://www.nowcoder.com/discuss/223753 
-【拼多多】拼多多数据分析远程一面 https://www.nowcoder.com/discuss/223641 
-【拼多多】拼多多 数据分析 远程二面 https://www.nowcoder.com/discuss/22***6 
-【拼多多】拼多多数分远程一面 https://www.nowcoder.com/discuss/222962 
-【拼多多】凉透了的拼多多数据分析二面（牛客再见，回家种田） https://www.nowcoder.com/discuss/222900 
-【拼多多】拼多多数分二面 https://www.nowcoder.com/discuss/222557 
-【拼多多】8.11拼多多数据分析现场面 https://www.nowcoder.com/discuss/221285 
-【拼多多】拼多多 数据分析提前批一面 https://www.nowcoder.com/discuss/219629 
-【拼多多】拼多多 数据分析 远程一面 https://www.nowcoder.com/discuss/219555 
-【拼多多】拼多多数分远程一面 https://www.nowcoder.com/discuss/219494 
-【拼多多】拼多多数据分析一面凉经 https://www.nowcoder.com/discuss/219359 
-【拼多多】拼多多数分一面远程 https://www.nowcoder.com/discuss/218750 
-【拼多多】拼多多学霸批数据分析笔经 https://www.nowcoder.com/discuss/212449 
-【蚂蚁、拼多多、华为、远景、华泰】大数据开发：春招获蚂蚁、拼多多、华为、远景、华泰等offer https://www.nowcoder.com/discuss/240064 
-【百度、华为、拼多多、字节、小米、航天三院】2019秋招总结（算法工程师，非科班） https://www.nowcoder.com/discuss/331793 
-【搜狗、拼多多、猿辅导、贝壳、滴滴、京东、好未来、招行信用卡、华为】秋招结束，算法面经总结帖 https://www.nowcoder.com/discuss/332004 
-【微软、阿里、腾讯、百度、快手、字节跳动、美团、拼多多、京东】微软阿里腾讯百度快手头条美团拼多多京东等面经 https://www.nowcoder.com/discuss/328114 
-【TP_LINK、拼多多、欢聚时代、旷视、美团、字节跳动】回馈牛客，发一波2019算法秋招面经 https://www.nowcoder.com/discuss/313708 
-【拼多多、触宝、字节跳动、快手、阿里、趋势科技、新浪微博、同花顺、VIVO、百度】秋招面试总结 https://www.nowcoder.com/discuss/310079 
-【滴滴】滴滴金融二面面经+拼多多对话一面（NLP） https://www.nowcoder.com/discuss/308182 
-【拼多多】拼多多正式批上海凉经 https://www.nowcoder.com/discuss/303648 
-【字节跳动、百度、依图、拼多多、海康、美团】算法上岸，特别回馈一下牛客上，发一波面经，祝各位前途似锦 https://www.nowcoder.com/discuss/302700 
-【拼多多、腾讯、阿里、科大讯飞、大疆、地平线、追一科技】2020届算法岗秋招已到尾声，在此记录全部历程（有面经） https://www.nowcoder.com/discuss/301668 
-【拼多多】拼多多算法面经 https://www.nowcoder.com/discuss/299369 
-【阿里、OPPO、VIVO、海康、旷视科技、华为、拼多多、依图科技】秋招上岸，经验分享 https://www.nowcoder.com/discuss/293565 
-【拼多多】拼多多算法oc https://www.nowcoder.com/discuss/266617 
-【百度、腾讯、美团、拼多多】百度、腾讯、美团、pdd面经 https://www.nowcoder.com/discuss/256725 
-【拼多多】pdd一面凉经 https://www.nowcoder.com/discuss/255299 
-【拼多多】收到拼多多offer call和意向书，贡献一波面经 https://www.nowcoder.com/discuss/250434 
-【拼多多】拼多多oc + 面经 + 一些感想 https://www.nowcoder.com/discuss/247965 
-【拼多多、依图、云从科技、美团、海康、欢聚时代、百度、追一科技、字节跳动】非科班渣硕秋招面经和总结 https://www.nowcoder.com/discuss/243926 
-【拼多多】pdd开奖 https://www.nowcoder.com/discuss/242325 
-【拼多多】拼多多武汉开奖了（NLP面经） https://www.nowcoder.com/discuss/237513 
-【拼多多】拼多多算法 一 二面经 https://www.nowcoder.com/discuss/233828 
-【寒武纪、作业帮、百度、腾讯、拼多多、蘑菇街】算法工程师面经+少量后端内容 2019年8月 BAT面经都有 https://www.nowcoder.com/discuss/231656 
-【拼多多】拼多多 2020.08.17 算法岗面经 https://www.nowcoder.com/discuss/226906 
-【拼多多】拼多多图像算法凉经 https://www.nowcoder.com/discuss/225968 
-【拼多多】PDD图像算法一面凉经 https://www.nowcoder.com/discuss/224360 
-【拼多多】拼多多一面 https://www.nowcoder.com/discuss/222772 
-【拼多多】拼多多算法一面面经 https://www.nowcoder.com/discuss/220011 
-【拼多多】拼多多 提前批算法岗 南京现场面三轮面经！！！ https://www.nowcoder.com/discuss/220591 
-【拼多多】拼多多学霸批 算法工程师面经 https://www.nowcoder.com/discuss/220587 
-【拼多多】武汉拼多多算法工程师面经 https://www.nowcoder.com/discuss/220959 
-【拼多多】拼多多武汉现场面经 https://www.nowcoder.com/discuss/220921 
-【拼多多】拼多多学霸批NLP面经 https://www.nowcoder.com/discuss/217515 
-【拼多多】拼多多提前批算法工程师面经 https://www.nowcoder.com/discuss/216469 
-【拼多多】拼多多提前批算法工程师面经 https://www.nowcoder.com/discuss/216469 
-【拼多多】拼多多运营oc还愿，附面经 https://www.nowcoder.com/discuss/330087 
-【拼多多】拼多多运营群面+hr面+三轮业务 https://www.nowcoder.com/discuss/317422
 
 ---
 

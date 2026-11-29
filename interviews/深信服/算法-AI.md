@@ -1,6 +1,6 @@
 # 深信服 · 算法/AI
 
-> 共 **19** 条 ｜ [返回总目录](../../README.md)
+> 共 **21** 条 ｜ [返回总目录](../../README.md)
 
 ---
 
@@ -906,6 +906,70 @@ loss波动与过拟合的原因分析与处理方法；
 
 ---
 
+## 春招投递记录
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2022-04-03 ｜ [原文链接](https://www.nowcoder.com/discuss/353159476905713664)
+
+双211计算机选手，二月底开始投，总共投了接近70家，记录了的只有50多家，到目前手上应该有三个稳了，打算去一家国企。后续应该不再投了，只打算看看几个国企的面试 
+
+ 目标base广州、深圳，投的基本都是测试、测试开发还有软件开发岗 
+
+ 后续应该不怎么上牛客了 😉 祝大家都能找到心仪的工作 
+
+ 深信服 笔试凉了
+ 网易游戏 放弃面试
+ 中望龙腾 测试工程师 一面 凉了
+ 汇智通信 C++开发 一面 凉了
+ 广发银行信用卡中心 机器学习管培生 方向不同，要的是大数据分析的，没了
+ throughwork 放弃做pdf作业
+ 中孚信息 C++开发工程师 放弃一面
+ 华润银行 软件开发工程师 放弃一面 
+ 浦发银行 忘了笔试
+ 4399 放弃笔试
+ 交通银行 软件开发工程师 已发offer 
+ 小米公司 笔试完了，可能凉了
+ 字节跳动 笔试凉了
+ 深圳联通 软件开发岗 放弃一面
+ CVTE 测试工程师 放弃二面 
+ shopee 测试工程师 一面 凉了
+ 中国民生银行 笔试完成
+ 中信期货 信息技术中心测试岗 暂时没有消息
+ 中移动信息技术 笔试完成
+ 电信天翼云 测试开发工程师 已发offer 
+ TP-link 应用测试工程师 查看简历一个月，应该凉了
+ shien 至今无消息应该凉了
+ 小鹏汽车 测试工程师 至今无消息应该凉了
+ 华勤集团 简历挂
+ 思谋科技 至今无消息应该凉了
+ 农行 软件测试工程师 放弃笔试 
+ 海康威视 软件测试工程师 笔试完了，状态一直不更新，可能凉了
+ 建发股份 至今无消息 
+ 华润银行 放弃面试
+ 中国平安 测试完了
+ 移动设计院 IT运维工程师 测试完了
+ 兴业银行 应用维护工程师 没有消息 
+ 广汽研究院 测试工程师 放弃二面
+ 迈瑞医学 测试工程师 没有消息 
+ 中电技术 软件测试工程师 放弃二面 
+ 中国移动 软件开发岗 笔试完成 
+ 中国电信 测试开发工程师 笔试完成
+ 中国电信研究院 测试开发工程师 笔试完成
+ 数字广东 测试工程师 放弃一面 
+ BIGO C/C++开发工程师（机器学习平台） 没有消息 
+ 京东方 软件开发工程师 放弃一面
+ 中兴 软件测试工程师 没有消息 
+ 华为 软件验证工程师 放弃笔试 
+ 光大银行 信息技术岗（广州）放弃笔试 
+ 科陆（国企） 测试工程师 没有消息 
+ 广州市建筑科学研究院集团 软件测试工程师 
+ 浦发银行 信息技术岗（深圳） 放弃一面 
+ 海量数据 测试工程师 放弃一面
+ 中国邮政广东 信息技术（专业类岗位）没有消息 
+ 招商银行 测试开发工程师 已发offer 
+ 上交所 测试工程师 电话叫我面试然后至今没联系我
+
+---
+
 ## 深信服算法一二面面经
 
 来源：牛客网 ｜ 类型：面经 ｜ 发布：2021-09-06 ｜ [原文链接](https://www.nowcoder.com/discuss/353158437951447040)
@@ -999,6 +1063,90 @@ loss波动与过拟合的原因分析与处理方法；
 来源：掘金 ｜ 类型：面经 ｜ 发布：2020-03-18 ｜ [原文链接](https://juejin.cn/post/6844904095900254222)
 
 我们先来看一下Linux后台开发的要求和薪资待遇。 负责移动游戏实时语音业务系统设计和开发工作。 熟悉Go语言开发，有机器学习开发经验者优先。 熟悉shell、其它常用脚本(lua、python)。 大家可以加群获取。
+
+---
+
+## 2020秋招面经大汇总（深信服）
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2019-08-31 ｜ [原文链接](https://www.nowcoder.com/discuss/353155332530708480)
+
+C++
+
+【深信服】深信服一面二面面经，凉凉 https://www.nowcoder.com/discuss/237672 
+
+【深信服】深信服三面凉经 https://www.nowcoder.com/discuss/237497 
+
+【深信服】深信服 C/C++ 二面 (base 深圳) https://www.nowcoder.com/discuss/235649 
+
+【深信服】C++深信服一面凉经 https://www.nowcoder.com/discuss/235079 
+
+【深信服】深信服(C/C++) 一面 凉凉 https://www.nowcoder.com/discuss/234125 
+
+【深信服】深信服二面面经 https://www.nowcoder.com/discuss/230653 
+
+【深信服】深信服一二面 https://www.nowcoder.com/discuss/231906 
+
+【深信服】深信服一面 攒人品 https://www.nowcoder.com/discuss/233161 
+
+【深信服】深信服一面C++ https://www.nowcoder.com/discuss/229218 
+
+【深信服】我真的太难了..深信服一面凉面 https://www.nowcoder.com/discuss/228876 
+
+【深信服】深信服面试软开二面 https://www.nowcoder.com/discuss/227772 
+
+【深信服】深信服电话一面凉经 https://www.nowcoder.com/discuss/227715 
+
+【深信服】为什么我的深信服三面不是HR啊 https://www.nowcoder.com/discuss/227359 
+
+【深信服】深信服 一面 可能是凉经 https://www.nowcoder.com/discuss/225929 
+
+【深信服】深信服C++凉筋 https://www.nowcoder.com/discuss/226196 
+
+【深信服】深信服电话面试一面二面(菜鸡没有三面) https://www.nowcoder.com/discuss/226107 
+
+【深信服】深信服优招研发C++一面凉经 https://www.nowcoder.com/discuss/226026 
+
+ 
+ 产品
+
+【深信服】【攒人品】深信服一面（凉） https://www.nowcoder.com/discuss/226210 
+
+【深信服】深信服（售前产品经理）一面挂凉经 https://www.nowcoder.com/discuss/223649 
+
+ 
+ 前端
+
+【深信服】深信服前端优招 offer已拿 https://www.nowcoder.com/discuss/238834 
+
+ 深信服前端电话二面(同时也求个offer) https://www.nowcoder.com/discuss/227734 
+
+【深信服】深信服一面过经 https://www.nowcoder.com/discuss/225869 
+
+【深信服】深信服 一面面经. https://www.nowcoder.com/discuss/225843 
+
+ 
+ 测开&测试
+
+【深信服】深信服- 一面/二面 测开面经 https://www.nowcoder.com/discuss/231613 
+
+【深信服】深信服测试面试经 https://www.nowcoder.com/discuss/233027 
+
+【 深信服】深信服测开电话一面，33min https://www.nowcoder.com/discuss/225828 
+
+【深信服】迷迷糊糊的深信服测开一面 https://www.nowcoder.com/discuss/225906 
+
+【深信服】深信服长研所测开一面凉经 https://www.nowcoder.com/discuss/226104 
+
+【深信服】深信服测开二面凉经 https://www.nowcoder.com/discuss/226045 
+
+ 
+ 算法
+
+【深信服】【深信服算法工程师一面-复盘】-希望能有二面 https://www.nowcoder.com/discuss/232192 
+
+【深信服】深信服一面面经 https://www.nowcoder.com/discuss/228067 
+
+【深信服】2020深信服提前批面经（凉经） https://www.nowcoder.com/discuss/226440
 
 ---
 
