@@ -1,6 +1,6 @@
 # 360 · 算法/AI
 
-> 共 **56** 条 ｜ [返回总目录](../../README.md)
+> 共 **55** 条 ｜ [返回总目录](../../README.md)
 
 ---
 
@@ -1748,76 +1748,6 @@ transformer代码细节，我当时听不太懂，可能问的是padding吧
 来源：掘金 ｜ 类型：面经 ｜ 发布：2019-10-18 ｜ [原文链接](https://juejin.cn/post/6844903969303576590)
 
 今天分享的一道算法面试题来源于360校园招聘2015届技术类笔试题。题目描述用某种排序方法对关键字序列（25,84,21,47,15,27,68,35,20）进行排序，序列的变化情况采样如下：请问采用
-
----
-
-## 2020秋招面经大汇总（融360）
-
-来源：牛客网 ｜ 类型：面经 ｜ 发布：2019-09-03 ｜ [原文链接](https://www.nowcoder.com/discuss/353155346954919936)
-
-C++
-
-【BIGO】BIGO C++一面面经 https://www.nowcoder.com/discuss/236059 
-
-【360】360面试面经 https://www.nowcoder.com/discuss/234897 
-
-【360】360c++服务器开发面经 https://www.nowcoder.com/discuss/234394 
-
- 
- Java
-
-【阿里】淘宝一面劝退经 https://www.nowcoder.com/discuss/236360 
-
- 
- 产品
-
-【360】360产品运营一面 https://www.nowcoder.com/discuss/235142 
-
- 
- 前端
-
-【360】360 前端一面、二面、HR面 https://www.nowcoder.com/discuss/237299 
-
-【360】360前端奇舞团一面凉经 https://www.nowcoder.com/discuss/236531 
-
-【360】360前端凉经 https://www.nowcoder.com/discuss/234877 
-
-【美团】美团前端电话面试新鲜出炉 https://www.nowcoder.com/discuss/229360 
-
-【字节跳动、瓜子、360、猿辅导、中信银行、老虎】头条猿辅导瓜子老虎证券等前端面经 https://www.nowcoder.com/discuss/213693 
-
- 
- 服务器开发
-
-【360】360凉面 服务端 （回馈牛客攒人品） https://www.nowcoder.com/discuss/236490 
-
- 
- 测开&测试
-
-【360】360智慧城市-测开一面凉经 https://www.nowcoder.com/discuss/238760 
-
-【360】360测开一面凉经，攒人品 https://www.nowcoder.com/discuss/236530 
-
-【360】360测开一面二面HR面面经 https://www.nowcoder.com/discuss/236411 
-
-【360】360 测试开发 一二三面面经 https://www.nowcoder.com/discuss/235995 
-
-【360、美团】360三面+美团二面 https://www.nowcoder.com/discuss/236501 
-
- 
- 游戏开发
-
-【字节跳动】游戏研发提前批——已收到意向书 https://www.nowcoder.com/discuss/212360 
-
-算法
-
-【360】360商业化广告8.28面经 https://www.nowcoder.com/discuss/238403 
-
-【360】360机器学习工程师面经 https://www.nowcoder.com/discuss/234803 
-
-【360】360 搜索广告算法工程师一面凉经 https://www.nowcoder.com/discuss/234108 
-
-【拼多多】PDD图像算法一面凉经 https://www.nowcoder.com/discuss/224360
 
 ---
 
