@@ -819,6 +819,47 @@ oc已拒。一面面试官特地（之后的mentor）打电话详细介绍了他
 
 ---
 
+## 25提前批 作业帮
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2024-07-24 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/e9c8d8b4cca843e585a4d0e99cce9dcc)
+
+[Offer]
+
+投递岗位：图像算法工程师（北京）
+
+BG：双9，无实习
+研究方向：计算机视觉（一篇一作SCI在投）
+
+7.1 投递 —— 7.24 一面 —— 7.30 二面 —— 8.2 三面 —— 8.13 意向 —— 10.19 Offer
+
+一面（30min）：
+自我介绍
+项目介绍（10min），提问项目创新点、与其他类似方法的比较等
+论文介绍（15min），提问创新点和技术细节
+Coding：手写cross entropy loss
+反问：业务场景、工作强度、后续流程
+
+二面（40min）：
+自我介绍
+项目介绍（20min），提问项目动机、完整流程与各种技术细节
+Coding：计算两个很大的整数相乘的结果（用竖式计算解决）
+提问有关人体姿态估计任务的方法、Transformer的结构、MHSA的作用
+提问什么时候可以过去实习、实验室后面的安排
+反问：业务场景、面试表现、后续流程
+
+三面（30min）：
+自我介绍
+选一个项目，用通俗的方式讲解，提问项目中具体负责的部分、项目分工
+提问项目中遇到的困难以及解决方式
+提问秋招投递情况，对工作的期望
+用三个词语来评价自己（说了三个正面词语，接着问有没有负面的词语评价自己）
+提问没有实习经历对自己工作能力有无影响
+反问：实习薪资和补助、实习生工作时间、后续流程
+
+ #面经#
+
+---
+
 ## 作业帮 广告算法 提前批 7.23 二面
 
 来源：牛客网 ｜ 类型：面经 ｜ 发布：2024-07-23 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/99998555b959436e8c1e04300d410f27)
@@ -2384,117 +2425,6 @@ transformer的经典八股
  旨在为当下正奋战在求职路上的牛友们点亮一盏明灯。 
 
  关于牛客访谈，如果你有任何好的建议，欢迎私信@小九妹妹(999991364) ~
-
----
-
-## 2020秋招面经大汇总（作业帮）
-
-来源：牛客网 ｜ 类型：面经 ｜ 发布：2019-08-31 ｜ [原文链接](https://www.nowcoder.com/discuss/353155331842842624)
-
-C++
-
-【作业帮、寒武纪、商汤、科大讯飞】分享最近的作业帮/寒武纪/商汤/科大讯飞面经 https://www.nowcoder.com/discuss/218906 
-
-【作业帮】作业帮数据研发面经 https://www.nowcoder.com/discuss/215188 
-
-【作业帮】作业帮提前批 后端开发一面面经 https://www.nowcoder.com/discuss/209716 
-
- Java.txt 
-
-【作业帮】迟到的作业帮面经(口头offer) https://www.nowcoder.com/discuss/226978 
-
-【百度,作业帮, 华为】菜鸡面经（百度 & 作业帮 & 华为） https://www.nowcoder.com/discuss/225270 
-
-【作业帮】作业帮提前批后端上岸贴 https://www.nowcoder.com/discuss/221026 
-
-【作业帮】作业帮后端开发一面面经 https://www.nowcoder.com/discuss/213987 
-
-【作业帮】作业帮后端一面，本菜鸡秋招第一枪，希望没凉 https://www.nowcoder.com/discuss/209726 
-
-【作业帮】作业帮后端面经 https://www.nowcoder.com/discuss/207128 
-
-【作业帮】作业帮后端面经 https://www.nowcoder.com/discuss/207754 
-
- 
- 前端
-
-【作业帮】作业帮前端提前批一面 https://www.nowcoder.com/discuss/223692 
-
-【作业帮】作业帮，一波三折的一面,前端 https://www.nowcoder.com/discuss/222147 
-
-【作业帮】作业帮前端提前批面经 https://www.nowcoder.com/discuss/219441 
-
-【作业帮】作业帮一面 https://www.nowcoder.com/discuss/211561 
-
-【作业帮】作业帮前端凉面 https://www.nowcoder.com/discuss/211055 
-
- 
- 后端&后台开发
-
-【作业帮】作业帮后台开发凉面 https://www.nowcoder.com/discuss/210308 
-
- 
- 测开&测试
-
-【作业帮】作业帮测试开发二面 https://www.nowcoder.com/discuss/236713 
-
-【头条 阿里 百度 作业帮】测开面经 头条 阿里 百度 作业帮 https://www.nowcoder.com/discuss/214829 
-
-【作业帮】作业帮提前批测试开发全流程详细面经 https://www.nowcoder.com/discuss/212867 
-
-【作业帮】作业帮测开一面凉经 https://www.nowcoder.com/discuss/212805 
-
-【作业帮】作业帮测开面经 https://www.nowcoder.com/discuss/211391 
-
-【作业帮】作业帮提前批测开一面二面hr面经 https://www.nowcoder.com/discuss/210324 
-
-【作业帮】作业帮提前批测开面试 https://www.nowcoder.com/discuss/208151 
-
-【作业帮】作业帮提前批测开面经 https://www.nowcoder.com/discuss/206572 
-
- 
- 算法
-
-【作业帮】作业帮1,2,3面面经（不包含hr面） https://www.nowcoder.com/discuss/235791 
-
-【寒武纪、作业帮、百度、腾讯、拼多多、蘑菇街】算法工程师面经+少量后端内容 2019年8月 BAT面经都有 https://www.nowcoder.com/discuss/231656 
-
-【作业帮、腾讯】作业帮NLP面试+腾讯NLP面试 https://www.nowcoder.com/discuss/230234 
-
-【作业帮】作业帮NLP面经 https://www.nowcoder.com/discuss/227552 
-
-【作业帮】2020作业帮提前批面经（凉经） https://www.nowcoder.com/discuss/226439 
-
-【作业帮】【作业帮NLP】成功面筋 https://www.nowcoder.com/discuss/218590 
-
-【作业帮】作业帮 视觉算法工程师 面经 https://www.nowcoder.com/discuss/218362 
-
-【作业帮】作业帮 机器学习算法面经 https://www.nowcoder.com/discuss/218216 
-
-【作业帮】作业帮CV一面 https://www.nowcoder.com/discuss/215679 
-
-【作业帮】作业帮一面凉经 https://www.nowcoder.com/discuss/216131 
-
-【作业帮】作业帮nlp面经 https://www.nowcoder.com/discuss/215140 
-
-【作业帮】作业帮一面 https://www.nowcoder.com/discuss/214657 
-
-【作业帮】深夜-作业帮NLP凉面 https://www.nowcoder.com/discuss/211426 
-
-【作业帮】作业帮_北京_算法岗_sp https://www.nowcoder.com/discuss/212220 
-
-【作业帮】作业帮 机器学习算法 面经 https://www.nowcoder.com/discuss/211326 
-
-【作业帮】作业帮一面，二面。估计二面已凉 https://www.nowcoder.com/discuss/208777 
-
-【作业帮】两次作业帮凉经 https://www.nowcoder.com/discuss/208481 
-
-【作业帮】作业帮nlp面经 https://www.nowcoder.com/discuss/208986 
-
- 
- 软件开发
-
-【作业帮】作业帮一面 https://www.nowcoder.com/discuss/210555
 
 ---
 
