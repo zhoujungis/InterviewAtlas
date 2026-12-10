@@ -4848,18 +4848,6 @@ S3是不是由s1和s2交错组成的
 
 ---
 
-## slam实习？
-
-来源：牛客网 ｜ 类型：面经 ｜ 发布：2024-05-09 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/703c259fd7494cd59771a6416718ced0)
-
-#牛客帮帮团来啦！有问必答# 暑期实习: 百度IDG、momenta、地平线，三个都是slam地图定位或者地图4D label方向的算法岗。
-已知信息：百度实习待遇比较好，魔子北京无房补；面试下来感觉地和魔倾向于实际落地可以接触到实际的工程项目经验，也介绍了对应的工作内容，清晰有挑战性；百度这边也是和robot taxi L4相关的算法岗，只是介绍工作内容的时候给我感觉比较笼统，可能当时讲的没那么清晰叭；此外，度和地属于暑期可转正，目前倾向于度子，想请教一下各位前辈同行的看法。可以的话能说一下为什么嘛？
-
-引流 momenta 地平线 华力 百度 小马智行
- #momenta 地平线 华力 百度 小马智行#
-
----
-
 ## 百度春招一二面凉经
 
 来源：牛客网 ｜ 类型：面经 ｜ 发布：2024-05-08 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/620a21cbf00a458a92c864babcc8bc4f)
@@ -10948,6 +10936,50 @@ C++
 
  自己是电子专业的，互联网的工作可以突击，但是要做好学习计划和安排，多刷题，多推公式绝对没问题；
  这是一些个人的经历，希望对大家有帮助；还愿；
+
+---
+
+## 秋招算法岗面经汇总
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2018-10-19 ｜ [原文链接](https://www.nowcoder.com/discuss/353154696628084736)
+
+秋招算法岗基本面完了，本人所有的面经附上，希望大家点个喜欢或关注，希望大家都能找到好的offer！ 
+
+ 
+ 
+
+ 阿里： https://www.jianshu.com/p/304e1023c4cb 
+
+ 美团： https://www.jianshu.com/p/bbe21ff40724 
+
+ 滴滴： https://www.jianshu.com/p/bc9d5f8206a0 
+
+ 头条： https://www.jianshu.com/p/5bc533d1bf62 
+
+ 百度大搜： https://www.jianshu.com/p/02d931d5c1c8 
+
+ 百度feed： https://www.jianshu.com/p/65032f77f903 
+
+ 知乎： https://www.jianshu.com/p/40259bb05357 
+
+ 贝壳： https://www.jianshu.com/p/cd0a809cf198 
+
+ 思特沃克： https://www.jianshu.com/p/0b5514908683 
+
+ 小米： https://www.jianshu.com/p/e34ebebae15f 
+
+ 搜狗： https://www.jianshu.com/p/8a116eb7fd32 
+
+ 猫眼： https://www.jianshu.com/p/c32787be3dc8 
+
+ 一点资讯： https://www.jianshu.com/p/fffc15c9d31d 
+
+ 便利蜂： https://www.jianshu.com/p/51e2d16f16a5 
+
+ 
+ 
+
+ 另外，本人建立了一个技术交流群，还有30个坑位，想要入群的可以私信我！
 
 ---
 
