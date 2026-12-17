@@ -1,6 +1,6 @@
 # 中国电信 · 算法/AI
 
-> 共 **23** 条 ｜ [返回总目录](../../README.md)
+> 共 **26** 条 ｜ [返回总目录](../../README.md)
 
 ---
 
@@ -341,6 +341,434 @@ MBTI是什么
 
 最后就是问为什么想来中国电信，为什么实习经历是互联网，但是却选择来央国企。这些问题挺经典的。主要就是围绕想要稳定一点的工作不想太累回答的，整体面试时间不到20分钟还算比较快的。其实我觉得也没有问到太多的技术知识，更多的应该还是看个人的经历吧。
 还有一点是面试之前会发很多链接让补全个人的一些信息比较复杂，建议提前做一下，不要拖到面试之前再去搞
+
+---
+
+## 从关键新闻和最新技术看AI行业2024.6.17-6.30期
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2024-07-07 ｜ [原文链接](https://www.nowcoder.com/discuss/639611743269896192)
+
+写在前面
+
+ 
+ 【WeThinkIn老实人报】旨在整理&挖掘AI行业的关键新闻和最新技术，同时Rocky会对这些关键信息进行解读，力求让读者们能从容跟随AI科技潮流。也欢迎大家提出宝贵的优化建议，一起交流学习💪
+
+ 
+ 
+ 欢迎大家关注Rocky的公众号：WeThinkIn
+
+ 欢迎大家关注Rocky的知乎： Rocky Ding 
+
+ AIGC算法工程师面试面经秘籍分享： ****************************************** 欢迎大家Star～
+
+ 获取更多AI行业的前沿资讯与干货资源
+
+ 
+ 大家好，我是Rocky。
+
+ 阅读Rocky创办的《WeThinkIn老实人报》，大家能够获得：
+
+ 
+ 掌握 AIGC 、 传统深度学习 以及 智能汽车 这三个AI行业核心方向的最新进展，能在评论区抒发观点，共同学习交流。
+
+ 找到 让自己灵光一现的关键新闻和最新技术 ，这对我们的职业生涯非常重要。
+
+ 理顺 国内AI行业头条新闻 、 全球AI行业头条新闻 、 AI产业链融资新闻 以及 AI技术进展头条新闻 四大板块， 降低我们对未来下一个核心价值（OpenAI式公司和AIGC式技术）的错判率 。
+
+ 
+ 本文是《WeThinkIn老实人报》的第二十六期， Rocky本次梳理的周期为2024年6月17号-2024年6月30号 。在本期中，Rocky会毫无保留地分享自己的核心观点，希望能给大家更多思考。
+
+ 关于作者
+
+ Rocky在校招期间拿到了北上广深杭等地的约10个算法offer，现在是一名算法研究员，目前专注于AIGC创新产品的落地应用以及AI算法解决方案的商用。
+
+ 在研究生期间，Rocky曾在京东研究院，星环科技，联想研究院，北大方正信产集团研究院，百融云创，中科院软件所等公司做算法实习生，对不同性质公司的商业闭环逻辑比较了解。
+
+ Rocky多次获得CVPR，AAAI，Kaggle等顶级平台的算法竞赛冠军和Top成绩。
+
+ Rocky相信人工智能，数据科学，商业逻辑，金融工具，终身成长，以及顺应时代的潮流会赋予我们超能力。
+
+ Rocky是自媒体WeThinkIn的创始人，积极在业余时间进行创业实践与基本面扩展。
+
+ Rocky喜欢分享和交流，秉持着“也要学习也要酷”的生活态度，希望能和大家多多交流。AI算法，面试，简历，求职等问题都可直接和我交流～
+
+ So，enjoy：
+
+ 正文开始
+
+ 目录先行
+
+ 
+ 读前大局观
+
+ 国内AI行业头条新闻
+
+ 全球AI行业头条新闻
+
+ AI产业链融资新闻
+
+ AI技术进展头条新闻
+
+ 
+ 读前大局观
+
+ Rocky将工业&科技分为三个维度：
+
+ 
+ 尖端工业&科技 ：包括新能源、AI、航空航天、军事工业、半导体、新药研发以及细分高精尖行业等。
+
+ 中端工业&科技 ：包括汽车、高铁、大飞机、大轮船以及已经突破的曾被宣称是“尖端工业”的产业。
+
+ 基础工业&科技 ：包括房地产、基建以及轻工业等基础制造业和基本生活用品业等。
+
+ 
+ 我们目前的发展阶段， 首先要解决的是中端工业&科技的市场占有率问题，需要占据全球市场的80%左右，并留下识大体顾大局的20%的海外公司共同成长，共享发展果实。 
+
+ 在基础工业&科技，目前主要是处在降本增效，持续优化的状态。 基础工业&科技包含了人们的衣食住行，是跨周期的、市场巨大的产业，依旧有很多机会。 
+
+ 在尖端工业&科技方面，拿AI行业为例，我们目前主要是跟紧世界最新趋势，问题不大的。从AI行业的政策、资本、产品、意识等都飞速迭代的当下，国内AI行业的产品落地与弯道超车能力依旧非常强。 此外像新能源、航空航天、军事工业等领域，已经进入与全球伙伴合作的阶段，市场上留下的更多是识大体顾大局的海外合作伙伴。
+
+ 国内AI行业头条新闻
+
+ AIGC产业新闻：
+
+ 1、金山办公重磅发布WPS AI海外版，应用亚马逊云科技生成式AI技术。
+
+ 2、四川长虹发布基于AI大模型的智慧家电AI平台“长虹云帆”，以及搭载云帆平台的国内首款8K高刷Mini-LED电视产品。
+
+ 3、百度文库宣布新产品“橙篇”行业首创10万字长文生成及多模态编辑能力，成为行业首个“查阅创编”一站式AI自由创作平台。
+
+ 4、阿里云推出首个AI程序员：具备架构师、开发工程师、测试工程师等岗位技能，最快可“分钟级”完成应用开发。
+
+ 5、腾讯旗下AI大模型应用“腾讯元宝”升级AI搜索及解析能力：可支持单文档最长1000万字的超长文处理，能够一次性解析最多50个文件。
+
+ 6、快手视频生成大模型“可灵”再度进化，正式推出图生视频功能及视频续写功能。
+
+ 7、科大讯飞：将于6月27日发布讯飞星火大模型V4.0，全面对标GPT-4 Turbo。
+
+ 8、零一万物Yi-Large等系列大模型正式登陆阿里云百炼平台，首次通过云厂商提供API服务。
+
+ 9、百度智能云千帆推出大模型普惠计划，文心旗舰模型首次免费。
+
+ 10、商汤科技宣布推出大模型0元购计划，将赠送5000万Token包。
+
+ Rocky观点：“AIGC时代的大规模补贴来了，这让Rocky想起了移动互联网时代。” 
+
+ 11、微盟发布面向企业客户的AI应用产品“WAI Pro”，探索企业级AI市场机遇。
+
+ 12、钉钉宣布对所有大模型厂商开放，构建中国最开放AI生态。
+
+ 13、科大讯飞宣布推出“讯飞星火API普惠政策”，星火Lite版本永久免费。
+
+ 14、字节跳动发布基于豆包大模型打造的智能开发工具“豆包MarsCode”，面向国内开发者免费开放。
+
+ Rocky观点：在进入2024年后，从大模型本身延伸到相应的细分领域，形成ToC、ToB和ToG三个非常大的机会点。和2023年不同的是，大模型的发布数量明显减少了，进入了大模型迭代优化与大模型之间厮杀的阶段。 
+
+ 新能源产业新闻：
+
+ 1、欧洲eVTOL制造商Lilium亚太地区总部落址深圳宝安，携手领跑低空经济。
+
+ 2、一加冰川电池沟通会官宣6月20日举行：一加携手宁德新能源共同打造，号称“高性能手机电池技术里程碑”。
+
+ 3、科大讯飞与智元机器人签订战略合作协议，共同探索人工智能技术在人形机器人领域的创新应用。
+
+ 4、高德地图面向汽车行业发布AutoSDK 750，升级车道级导航5.0、多场景车道级安全预警等多项功能。
+
+ 5、中国电信成立低空经济产业联盟，并发布“低空领航者”行动计划。
+
+ 6、懂车帝：未来一年将投入8亿元现金和1000亿流量，扶持优质汽车内容产出。
+
+ Rocky观点：新能源行业的发展所催生的电动车行业与新制造业，是跨周期的。加上互联网思维，相信可以和特斯拉一起形成合力，让最后存活下来的海外车企们更加识大体、顾大局。 
+
+ 传统深度学习&芯片产业新闻：
+
+ 1、华为云华东（芜湖）数据中心正式开服，华为云全国存算网枢纽节点布局全面完成。
+
+ 2、高德地图携手中安联成立“智慧交通应用联合实验室”，科技力量守护货运安全。
+
+ 3、神州数码与映云科技签署合作协议，加速AI时代的数据解决方案落地应用。
+
+ 4、京东宣布已完成鸿蒙原生应用核心版本开发，即将在华为应用市场上架。
+
+ 5、华为：截至目前鸿蒙生态设备已超过9亿台，HarmonyOS开发者人数超过254万，持续为亿万消费者带来创新体验。
+
+ Rocky观点：“国产替代领域是一个非常实际的产业，有很大的机会，同时为了防止卡脖子，也是非常有必要的一个产业。” 
+
+ 6、华为宣布推出开发者布道师计划：未来3年内发展3000名布道师，推广鲲鹏、昇腾、鸿蒙、华为云等生态。
+
+ 7、高德地图登陆原生鸿蒙，地图导航领域首家支持跨终端服务。
+
+ 8、华为发布AI入网“开城计划”，第一阶段将赋能1000名站点工程师、管理超过10000个站点。
+
+ 9、华为全国首个数字服务创新中心落地成都高新区，助力发展新质生产力。
+
+ 互联网产业新闻：
+
+ 1、蚂蚁集团发布可持续发展报告：重投科技普惠，2023年研发投入211.9亿元。
+
+ 2、蚂蚁集团创新科技总部大楼在北京海淀挂牌，预计7月底启用。
+
+ 3、微博转发功能全新升级：字数上限扩展为500字，超级会员用户优先开放。
+
+ 4、拉勾招聘正式上线出海招聘板块，中国企业加速出海。
+
+ Rocky观点：“出海是必须的，全球市场的蛋糕必须进行攫取。” 
+
+ 5、360公司在天津成立中小企业扶持中心，助力企业数字化转型。
+
+ 6、钉钉回应出海：确有相关布局，已服务数百家中资企业出海场景。
+
+ 商业基本面新闻：
+
+ 1、2023年度国家科学技术奖励名单公布：共评选出250个项目，华为、比亚迪、科大讯飞等公司获奖。
+
+ 全球AI行业头条新闻
+
+ AIGC产业新闻：
+
+ 1、OpenAI组建国际游说团队，全球事务团队人数已增至35人。
+
+ Rocky观点：“全世界有人的地方，就有人情世故，就有合作要疏通。” 
+
+ 2、亚马逊云科技宣布推出安全服务新功能，为生成式AI加上“安全锁”。
+
+ 3、英伟达开源Nemotron-4 340B（3400亿参数）系列模型，可生成合成数据用于训练大型语言模型（LLM）。
+
+ 4、亚马逊AWS宣布向全球初创公司提供2.3亿美元，以加速生成式AI应用程序的创建。
+
+ 5、Spotify推出其首个内部创意机构Creative Lab，将开始测试生成式AI广告。
+
+ 6、“炒掉”AI点餐员，麦当劳叫停与IBM合作的自动点餐测试项目。
+
+ 7、软银据悉将与人工智能搜索引擎初创公司Perplexity AI开始战略合作。
+
+ 8、三星电子与首尔大学共同成立人工智能联合研究中心，致力于推进先进AI技术的研究项目。
+
+ 9、谷歌在印度推出AI聊天机器人Gemini移动应用，提供英语和9种印度语言版本。
+
+ 10、环球音乐集团宣布与人工智能技术公司SoundLabs合作。
+
+ 11、Adobe更新服务条款，重申不会使用用户作品训练AI。
+
+ 12、OpenAI拓展医疗保健领域，与Color Health合作探索使用GPT-4o模型创建AI工具Cancer Copilot。
+
+ 13、OpenAI竞争对手Anthropic宣布推出Claude 3.5 Sonnet，为其迄今为止性能最强大的AI模型。
+
+ 14、甲骨文：将在西班牙人工智能和云计算领域投资超过10亿美元。
+
+ 15、谷歌DeepMind创新AI技术，可为视频自动生成配乐和对白。
+
+ 16、软银集团创始人孙正义：新一轮投资将致力于打造“超级人工智能”。
+
+ 17、OpenAI收购企业搜索和分析初创公司Rockset，帮助客户筛选数据。
+
+ 18、因担心数字市场法影响，苹果今年不会在欧盟市场推出人工智能技术。
+
+ Rocky观点：“为了能够培育欧盟自己的科技公司，欧盟一定会给美国科技行业使最大的绊子的。虽然欧盟中充斥着美国的走狗，但是一些残存的真正的欧洲人是不会放弃任何一个反抗机会的，因为这是真正的欧洲人必须做的。” 
+
+ 19、英伟达将在中东五国数据中心部署AI技术，首次在当地大规模推出产品。
+
+ 20、OpenAI将采取额外措施，停止其不支持的国家和地区的API使用。
+
+ 21、OpenAI宣布其首款适用于Mac的ChatGPT聊天机器人应用正式面向所有用户开放下载。
+
+ Rocky观点：全球的AIGC行业发展都非常迅速，我们需要紧跟AIGC行业的最新进展，将先进的技术工具化，同时思考关键产品的逻辑。 
+
+ 新能源产业新闻：
+
+ 1、安森美推出最新第7代IGBT模块，助力可再生能源应用简化设计并降低成本。
+
+ 2、美国电动汽车初创公司Fisker在特拉华州申请破产保护，预计负债1亿至5亿美元。
+
+ 3、安森美拟投资20亿美元扩建捷克芯片厂，以扩大碳化硅产能。
+
+ 4、京瓷将投100亿日元扩大电池产量，将家用蓄电池产量翻倍。
+
+ 5、西门子能源获得沙特阿拉伯15亿美元电站订单，总装机容量近4吉瓦。
+
+ 6、谷歌旗下自动驾驶汽车公司Waymo宣布向所有旧金山用户开放无人驾驶出租车服务。
+
+ 传统深度学习&芯片产业新闻：
+
+ 1、三星整合存储芯片、代工和封装提供一站式服务，加快交付AI芯片。
+
+ 2、三星发布半导体技术路线图：引入尖端晶圆代工技术，加强AI芯片生产“一站式”服务。
+
+ 3、微软拟在西班牙投资71.6亿美元建新数据中心，预计将在10年内完成。
+
+ 4、SK海力士大幅扩产第5代1b DRAM，以应对HBM及DDR5需求增加。
+
+ 5、亚马逊计划在德国投资100亿欧元，以扩展物流网络和云基础设施。
+
+ 6、三星电子计划大力投资GPU领域，以推动其半导体工艺创新及AI研发。
+
+ Rocky观点：“三星有想法是好的，但是美国不会允许的，虽然三星已经是美国公司，但只要对英伟达等美国公司有一点点的威胁，会进行及时的收割，这是必然的。” 
+
+ 7、亚马逊北美最大规模淘汰塑料填充气袋，快递盒改用纸质回收材料填充。
+
+ 互联网产业新闻：
+
+ 1、YouTube与北美在线杂货平台Instacart达成合作，将推出全新购物广告功能。
+
+ 2、微软宣布启动“安全未来计划”，网页版Outlook用户将于6月30日开始无法再访问其Gmail收件箱。
+
+ 3、欧盟将对苹果公司采取进一步措施，确保App Store和iOS遵守《数字市场法案》。
+
+ 4、聊天软件鼻祖ICQ正式停止服务，即时通讯先驱结束28年使命。
+
+ 5、三星官宣将于7月10日在法国巴黎举办Galaxy Unpacked发布会，Galaxy Z Fold6/Flip6折叠屏手机将登场。
+
+ 商业基本面新闻：
+
+ 1、英伟达总市值3.34万亿美元再创历史新高，超越微软、苹果成为全球市值最高公司。
+
+ AI产业链融资新闻
+
+ Rocky观点：《WeThinkIn老实人报》将从投资视角与长期主义出发，挖掘初创公司的势能与机会点。 
+
+ 1、消费级NAS存储产品及软件服务提供商“冰鲸科技”完成数千万元Pre-A+轮融资。
+
+ 2、中高阶智能驾驶解决方案提供商“轻舟智航”完成数亿元C轮融资。
+
+ 3、AI儿童教育产品研发商“柯南AI”完成数百万元天使轮融资。
+
+ 4、3D ToF芯片和解决方案提供商“光微科技”完成数千万元新一轮融资。
+
+ 5、氢能重卡运输运营服务商“荣程新能集团”完成超5000万元Pre-A轮融资。
+
+ 6、多模态大模型研究和开发商“智子引擎”完成超千万元Pre-A轮融资。
+
+ 7、多模态大型机器人研发商“银河通用”完成7亿元天使轮融资。
+
+ 8、AI驱动药物递送和药物发现企业“剂泰医药”完成1亿美元C轮融资。
+
+ 9、实时互动边缘云服务商“庭宇科技”完成数亿元B轮融资。
+
+ 10、原生3D生成AI服务商“DreamTech”完成数千万元天使轮及天使+轮融资。
+
+ Rocky观点：等过了2年、3年、5年甚至10年，再回过头来打开本期文章，看看里面的初创公司是飞速成长，还是已经消亡，就能体会到时间的意义。 
+
+ AI技术进展头条新闻
+
+ Rocky观点：《WeThinkIn老实人报》将从工业界出发，以投资、CEO以及CTO视角挖掘技术发展的落地可能性与明星技术的潜力。 
+
+ 1、文生视频大模型Gen-3 Alpha重磅发布！
+
+ 6月17日晚，Runway在官网发布了全新文生视频模型——Gen-3 Alpha。
+
+ 与Gen-2相比，Gen-3在生成视频的质量、色彩、饱和度、光影、文本语义还原、运镜、动作一致性、场景切换等实现大幅度提升。
+
+ Gen-3 Alpha官方地址： https://runwayml.com/blog/introducing-gen-3-alpha/ 
+
+ 2、潞晨Open-Sora开源大升级：可以生成单镜头16秒720p高清视频！
+
+ 文生视频界的开源战士——潞晨Open-Sora在720p高清文生视频质量和生成时长上实现了突破性进展，支持无缝产出任意风格的高质量短片。
+
+ 
+
+ 开源地址： https://github.com/hpcaitech/Open-Sora 
+
+ 技术报告地址： https://github.com/hpcaitech/Open-Sora/blob/main/docs/zh_CN/report_v3.md 
+
+ 3、谷歌推出V2A，可为视频大模型自动匹配语音！
+
+ 谷歌Deepmind在官网推出了视频转音频模型V2A。用户可以用视频+文本提示的方式，通过V2A为视频模型自动匹配语音，进一步节省制作时间和提高效率。
+
+ 
+
+ 官方地址： https://deepmind.google/discover/blog/generating-audio-for-video/ 
+
+ 4、Claude 3.5 Sonnet正式发布，号称代码能力超GPT-4o！
+
+ 6月20日晚，Anthropic在官网正式发布了Claude 3.5 Sonnet。
+
+ 
+
+ 据悉，Sonnet是Claude 3.5系列中第一个，也是Anthropic目前最强的视觉模型，其代码生成能力以及新引入的可视化“Artifacts”功能，是目前代码生成领域最强的大模型之一。随后Anthropic还会发布Haiku和Opus版本。
+
+ 
+
+ 官方试用地址： https://www.anthropic.com/news/claude-3-5-sonnet 
+
+ 5、阿里Qwen-2成全球开源大模型排行榜第一，中国处于领导地位！
+
+ 6月27日凌晨，开源平台huggingface的联合创始人兼首席执行官Clem在社交平台宣布，阿里最新开源的Qwen2-72B指令微调版本，成为开源模型排行榜第一名，中国在全球开源大模型领域处于领导地位。
+
+ Qwen-2开源地址： https://huggingface.co/Qwen/Qwen2-72B-Instruct 
+
+ 6、谷歌开源Gemma-2：同类小参数大模型中性能最佳之一！
+
+ 6月28日，谷歌宣布开源最新大模型Gemma 2。Gemma 2一共有9B和27B两种参数，与上一代相比性能大幅度提升，但部署要求却大幅度下降，只需要一块NVIDIA H100 Tensor Core GPU或TPU主机就能使用。
+
+ 在同类小参数大模型中，Gemma 2超过了Llama-3 8B等大模型，性能逼近Qwen1.5成为同类最佳模型之一。
+
+ 开源地址： https://www.kaggle.com/models/google/gemma-2 
+
+ 在线使用地址： https://aistudio.google.com/app/prompts/new_chat?model=gemma-2-27b-it 
+
+ 7、Stable Diffusion XL核心基础知识，从0到1搭建使用Stable Diffusion XL进行AI绘画，从0到1上手使用Stable Diffusion XL训练自己的AI绘画模型，AI绘画领域的未来发展等全维度解析文章正式发布！
+
+ 码字不易，欢迎大家多多点赞：
+
+ Stable Diffusion XL文章地址： https://zhuanlan.zhihu.com/p/643420260 
+
+ 8、Stable DiffusionV1-V2核心原理，核心基础知识，网络结构，经典应用场景，从0到1搭建使用Stable Diffusion进行AI绘画，从0到1上手使用Stable Diffusion训练自己的AI绘画模型，Stable Diffusion性能优化等全维度解析文章正式发布！
+
+ 码字不易，欢迎大家多多点赞：
+
+ Stable Diffusion文章地址： https://zhuanlan.zhihu.com/p/632809634 
+
+ 9、ControlNet核心基础知识，核心网络结构，从0到1使用ControlNet进行AI绘画，从0到1上手构建ControlNet高级应用等全维度解析文章正式发布！
+
+ 码字不易，欢迎大家多多点赞：
+
+ ControlNet文章地址： https://zhuanlan.zhihu.com/p/660924126 
+
+ 10、LoRA系列模型核心基础知识，从0到1使用LoRA模型进行AI绘画，从0到1上手训练自己的LoRA模型，LoRA变体模型介绍，优质LoRA推荐等全维度解析文章正式发布！
+
+ 码字不易，欢迎大家多多点赞：
+
+ LoRA文章地址： https://zhuanlan.zhihu.com/p/639229126 
+
+ 11、最全面的AIGC面经《手把手教你成为AIGC算法工程师，斩获AIGC算法offer！（2024年版）》文章正式发布！
+
+ 码字不易，欢迎大家多多点赞：
+
+ AIGC面经文章地址： https://zhuanlan.zhihu.com/p/651076114 
+
+ 12、10万字大汇总《“三年面试五年模拟”之算法工程师的求职面试“独孤九剑”秘籍》文章正式发布！
+
+ 码字不易，欢迎大家多多点赞：
+
+ 算法工程师三年面试五年模拟文章地址： **************************************** 
+
+ 《三年面试五年模拟》github项目地址（ 希望大家能给个star ）： https://github.com/****************************************** 
+
+ 13、Stable Diffusion WebUI、ComfyUI、Fooocus三大主流AI绘画框架核心知识，从0到1搭建AI绘画框架，从0到1使用AI绘画框架的保姆级教程，深入浅出介绍AI绘画框架的各模块功能，深入浅出介绍AI绘画框架的高阶用法等全维度解析文章正式发布！
+
+ 码字不易，欢迎大家多多点赞：
+
+ AI绘画框架文章地址： https://zhuanlan.zhihu.com/p/673439761 
+
+ 推荐阅读
+
+ 1、《三年面试五年模拟》面试秘籍
+
+ 《三年面试五年模拟》面试秘籍旨在整理&挖掘AI算法工程师在实习/校招/社招时所需的干货知识点与面试方法，力求让读者在获得心仪offer的同时，增强技术基本面。
+
+ Rocky已经将《三年面试五年模拟》面试秘籍的完整版构建在Github上：** https://github.com/******************************************/tree/main**，欢迎大家star！ 
+
+ 
+
+ 想要一起进行项目共建的朋友，欢迎点击链接加入项目团队： ******************迎接AIGC时代 
+
+ 3、其他
+
+ 《WeThinkIn老实人报》的第二十六期就完整展现在大家面前了，未来引领AI科技浪潮和变革的要素可能就在其中，每个给本文一键三连的朋友，一定会挖掘到属于自己的机会点！ 
+
+ 最后，希望在AIGC时代中，大家能和Rocky一起，飞速成长！
+
+ [ ]
 
 ---
 
@@ -897,5 +1325,535 @@ Java 中有哪些垃圾回收算法？
 
  
  [面试多多][锦鲤附体][offer+1][大厂offer][来个offer][工作顺利][心想事成][面试多多][面试多多][面试多多][面试多多][面试多多][面试多多][面试多多]
+
+---
+
+## 2020算法岗面经集合
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2020-02-27 ｜ [原文链接](https://www.nowcoder.com/discuss/353147746544721920)
+
+【商汤】实习经验分享｜商汤公司CV岗 
+【BIGO】Bigo算法面经（顺便求建议） https://www.nowcoder.com/discuss/350733 
+【百度、字节跳动】算法面经：百度，字节跳动 https://www.nowcoder.com/discuss/350817 
+【微软】微软苏州面经 https://www.nowcoder.com/discuss/350440 
+【小米】小米视觉算法面经 https://www.nowcoder.com/discuss/350587 
+【百度】百度大搜VS(垂搜)面经回馈牛客 https://www.nowcoder.com/discuss/349847 
+【华为、多益网络、29所、寒武纪、中兴、云从科技、追一科技、海康、趋势科技、星环科技、BIGO、京东、小米、农行、招银网络、VIVO、百度】推荐系统算法岗秋招个人总结，整理面经和心得，感谢回馈牛油 https://www.nowcoder.com/discuss/349454 
+【小红书、科大讯飞、58、滴滴、马蜂窝、百信银行】我的秋招记录——（面经+感悟） https://www.nowcoder.com/discuss/348316 
+【美团、快手、Keep、小米、OPPO、贝壳】秋招总结帖 https://www.nowcoder.com/discuss/342038 
+【快看漫画、AiBee、新浪、慧科、新东方、联通、华为、】秋招面经——干货不多 https://www.nowcoder.com/discuss/339289 
+【奥比中光、顺丰科技、中信、苏宁、TCL、蜂巢】非科班算法2020秋招经历总结 https://www.nowcoder.com/discuss/338172 
+【美团】美团算法岗面经 https://www.nowcoder.com/discuss/338662 
+【美团】美团算法岗面经 https://www.nowcoder.com/discuss/338662 
+【百度，顺丰，依图，阿里，京东】总结一下自己的秋招吧 附带面经。 https://www.nowcoder.com/discuss/337100 
+【智加科技、之江实验室、虹软】秋招小结 https://www.nowcoder.com/discuss/335637 
+【百度、华为、拼多多、字节、小米、航天三院】2019秋招总结（算法工程师，非科班） https://www.nowcoder.com/discuss/331793 
+【搜狗、拼多多、猿辅导、贝壳、滴滴、京东、好未来、招行信用卡、华为】秋招结束，算法面经总结帖 https://www.nowcoder.com/discuss/332004 
+【智加科技】最后，还是选择了智加科技Plusai(秋招总结，长文) https://www.nowcoder.com/discuss/334857 
+【字节跳动】回报牛客：发一下字节算法工程师面经，时间久了只能发个大概。 https://www.nowcoder.com/discuss/330565 
+【华为】华为算法面经 https://www.nowcoder.com/discuss/328242 
+【微软、阿里、腾讯、百度、快手、字节跳动、美团、拼多多、京东】微软阿里腾讯百度快手头条美团拼多多京东等面经 https://www.nowcoder.com/discuss/328114 
+【思科、平安科技、快手、字节跳动、英特尔、华为、TP_LINK、寒武纪】个人秋招面经汇总，和大家交流分享一下 https://www.nowcoder.com/discuss/323813 
+【乐贝】乐贝电商面经 https://www.nowcoder.com/discuss/324717 
+【顺丰】顺丰同城算法面试经验 https://www.nowcoder.com/discuss/324588 
+【VIVO、TP_LINK、字节跳动、百度、华为】秋招总结：非机器学习科班学生漫长的算法工程师上岸之旅 https://www.nowcoder.com/discuss/326300 
+【字节跳动】十面字节跳动，老哥们节日快乐 https://www.nowcoder.com/discuss/324100 
+【字节跳动】字节跳动——机器人算法工程师（视频面试） https://www.nowcoder.com/discuss/323272 
+【联影】联影——算法面经 https://www.nowcoder.com/discuss/323292 
+【明略】明略——科学院算法工程师 https://www.nowcoder.com/discuss/323279 
+【阿里】阿里算法岗面经 https://www.nowcoder.com/discuss/318821 
+【中国移动】中国移动人工智能研究院 电信-广州深圳面经 https://www.nowcoder.com/discuss/322005 
+【滴滴、虎牙、星环科技、盛大游戏、百度】机器学习算法岗秋招面试总结 https://www.nowcoder.com/discuss/***402 
+【阿里】阿里算法岗面经 https://www.nowcoder.com/discuss/318821 
+【寒武纪】寒武纪深度学习框架研发工程师面经 https://www.nowcoder.com/discuss/***673 
+【云从科技、美团、百度、网易、京东、阿里、华为、依图】菜鸡的算法岗面筋 https://www.nowcoder.com/discuss/***551 
+【蚂蚁，滴滴，百度，浦发，携程，paypal，欢聚时代，巨人网络】上海算法秋招总结(只考虑上海的同学可以参考) https://www.nowcoder.com/discuss/318508 
+【阿里、华为、海康威视、滴滴、大华、欢聚时代、网易雷火】秋招基本结束，回馈牛油，算法精华面经 https://www.nowcoder.com/discuss/315179 
+【中兴】秋招总结 前后15天 已签中兴 （感觉心态又强大了些） https://www.nowcoder.com/discuss/315149 
+【华为】华为厦门地区还愿，附面经 https://www.nowcoder.com/discuss/316134 
+【科大讯飞】渣渣的艰难的科大讯飞 https://www.nowcoder.com/discuss/315658 
+【农行】农行上研还愿，附上秋招总结和农行笔面体检经！ https://www.nowcoder.com/discuss/315584 
+【TP_LINK、拼多多、欢聚时代、旷视、美团、字节跳动】回馈牛客，发一波2019算法秋招面经 https://www.nowcoder.com/discuss/313708 
+【有赞、快手、阿里、华为、美团、搜狗】秋招算法面经 https://www.nowcoder.com/discuss/315670 
+【云从】云从cv面经, 攒人品, 许愿求上岸 https://www.nowcoder.com/discuss/314544 
+【作业帮、京东、BIGO、科大讯飞、快手】秋招上岸，感谢快手，回馈牛客 https://www.nowcoder.com/discuss/315174 
+【360、微博、百度、字节跳动】广告算法秋招总面经 https://www.nowcoder.com/discuss/312020 
+【京东】京东算法工程师补招面经 https://www.nowcoder.com/discuss/311573 
+【字节跳动】字节跳动效率工程团队 算法实习生 一面凉经 https://www.nowcoder.com/discuss/311673 
+【爱奇艺】爱奇艺机器学习算法远程面经 https://www.nowcoder.com/discuss/309558 
+【拼多多、触宝、字节跳动、快手、阿里、趋势科技、新浪微博、同花顺、VIVO、百度】秋招面试总结 https://www.nowcoder.com/discuss/310079 
+【依图】依图算法面经 https://www.nowcoder.com/discuss/309753 
+【滴滴】滴滴金融二面面经+拼多多对话一面（NLP） https://www.nowcoder.com/discuss/308182 
+【京东】京东AI面经（凉经） https://www.nowcoder.com/discuss/308660 
+【招银网络】招银网络 算法 面经 https://www.nowcoder.com/discuss/308783 
+【百度】百度知识图谱nlp日常实习一面凉 https://www.nowcoder.com/discuss/304019 
+【贝壳】贝壳算法面经 https://www.nowcoder.com/discuss/305401 
+【华为】华为面经-算法工程师-上海无线 https://www.nowcoder.com/discuss/305463 
+【拼多多】拼多多正式批上海凉经 https://www.nowcoder.com/discuss/303648 
+【招银】招银（深圳）NLP算法实习到转正经历 https://www.nowcoder.com/discuss/303355 
+【招银】招银算法面经-杭州 https://www.nowcoder.com/discuss/301991 
+【字节跳动、百度、依图、拼多多、海康、美团】算法上岸，特别回馈一下牛客上，发一波面经，祝各位前途似锦 https://www.nowcoder.com/discuss/302700 
+【58】58同城算法面经 https://www.nowcoder.com/discuss/301186 
+【拼多多、腾讯、阿里、科大讯飞、大疆、地平线、追一科技】2020届算法岗秋招已到尾声，在此记录全部历程（有面经） https://www.nowcoder.com/discuss/301668 
+【电信】上海电信研究院算法一面凉经 https://www.nowcoder.com/discuss/297212 
+【拼多多】拼多多算法面经 https://www.nowcoder.com/discuss/299369 
+【新浪】新浪算法一面凉经 https://www.nowcoder.com/discuss/298607 
+【依图科技】依图算法工程师已签约，秋招完整面经回馈牛客 https://www.nowcoder.com/discuss/297368 
+【友塔游戏】友塔游戏算法一面面经 https://www.nowcoder.com/discuss/299556 
+【阿里、OPPO、VIVO、海康、旷视科技、华为、拼多多、依图科技】秋招上岸，经验分享 https://www.nowcoder.com/discuss/293565 
+【OPPO】OPPO机器学习算法工程师面经 https://www.nowcoder.com/discuss/294164 
+【大疆、华为、海康、图森、小马智行、地平线、momenta、滴滴】SLAM秋招面经 https://www.nowcoder.com/discuss/294308 
+【阿里、腾讯、pony、华为、图森未来、地平线、百度、滴滴、快手】非CS科班面经 https://www.nowcoder.com/discuss/294495 
+【腾讯】图像处理、计算机视觉算法面经 https://www.nowcoder.com/discuss/294435 
+【腾讯、京东、百度、星环科技、小米】offer call 还愿，也总结下秋招吧 https://www.nowcoder.com/discuss/294270 
+【媒智科技】媒智科技CV算法面经 https://www.nowcoder.com/discuss/295411 
+【商汤科技】商汤凉经 https://www.nowcoder.com/discuss/291250 
+【顺丰，滴滴，快手，依图，腾讯，远景，百度，搜狗，oppo，58同城，华为】转行渣硕的算法路，记录走过的坑和一些笔经面经给转行算法的同学 https://www.nowcoder.com/discuss/295287 
+【小米】小米一二面面经。cv图像 https://www.nowcoder.com/discuss/291307 
+【招银网络】招银网络两面凉经(算法+开发) https://www.nowcoder.com/discuss/291314 
+【VIVO】写一下vivo的面经贡献给牛油吧（sp已拒） https://www.nowcoder.com/discuss/289941 
+【VIVO】vivo算法提前批面经(已拿offer) https://www.nowcoder.com/discuss/289716 
+【大疆】我的大疆(Dji)2019校招经验分享 https://www.nowcoder.com/discuss/288230 
+【阿里】阿里 算法岗意向书 还愿附面经 https://www.nowcoder.com/discuss/288226 
+【阿里，百度，腾讯，美团，网易】阿里，百度，腾讯，美团，网易互娱等公司算法面经 https://www.nowcoder.com/discuss/290749 
+【虎牙、商汤、字节跳动、海康、VIVO、腾讯、华为、中兴】秋招经历，顺便OFFER求比较 https://www.nowcoder.com/discuss/288991 
+【科大讯飞】科大讯飞算法提前批凉经 https://www.nowcoder.com/discuss/289720 
+【旷视科技】旷视五面挂经 https://www.nowcoder.com/discuss/290118 
+【依图科技】【依图科技】 还愿面经 https://www.nowcoder.com/discuss/289488 
+【云从】云从科技cv岗北京视频面上岸面经 https://www.nowcoder.com/discuss/290772 
+【招银网络】招银一面凉经（投的算法） https://www.nowcoder.com/discuss/290742 
+【追一科技、华为、蘑菇街、云从、科大讯飞】2020算法上岸路-附面经 https://www.nowcoder.com/discuss/289916 
+【百度】百度面经 https://www.nowcoder.com/discuss/286628 
+【云从】云从视觉面经，三面 https://www.nowcoder.com/discuss/286221 
+【字节跳动】字节cv一面凉经 https://www.nowcoder.com/discuss/285880 
+【快手】快手cv-面经 https://www.nowcoder.com/discuss/283619 
+【平安】平安寿险算法工程师现场面面经(西安场) https://www.nowcoder.com/discuss/284310 
+【携程】携程算法一二面面经 https://www.nowcoder.com/discuss/285002 
+【猿辅导】2020猿辅导面经 https://www.nowcoder.com/discuss/284924 
+【云从】2020秋招个人总结帖 https://www.nowcoder.com/discuss/284917 
+【招银】招银网络科技算法岗面经 https://www.nowcoder.com/discuss/283768 
+【中国电信】许愿电信云算法offer（附面经） https://www.nowcoder.com/discuss/283721 
+【依图】依图三面凉经-【算法工程师-上海/杭州/北京】 https://www.nowcoder.com/discuss/279984 
+【远景】远景一二三面面经 https://www.nowcoder.com/discuss/280938 
+【字节跳动、华为、哔哩哔哩、深信服、中兴】非科班的秋招总结 https://www.nowcoder.com/discuss/280974 
+【百度】百度CV面经 https://www.nowcoder.com/discuss/279827 
+【百度】百度机器学习/数据挖掘一面面经（60min 上海）： https://www.nowcoder.com/discuss/278973 
+【阿里】阿里巴巴面经-NLP https://www.nowcoder.com/discuss/279013 
+【海康】海康 研究院 图像算法 面经 https://www.nowcoder.com/discuss/279216 
+【小红书】小红书收到oc，算法岗，base上海，前来还愿 https://www.nowcoder.com/discuss/279278 
+【新浪】新浪微博凉经 https://www.nowcoder.com/discuss/279934 
+【依图】依图三面凉经-【算法工程师-上海/杭州/北京】 https://www.nowcoder.com/discuss/279984 
+【招银网络】复盘一下招银网络科技笔试-算法岗 https://www.nowcoder.com/discuss/279563 
+【招银网络】分享招银网络科技面经，希望好运来 https://www.nowcoder.com/discuss/277363 
+【中兴】中兴一面面经 https://www.nowcoder.com/discuss/279807 
+【字节跳动、华为】【面经】字节跳动/华为 算法实习面试 https://www.nowcoder.com/discuss/275818 
+【BIGO】Bigo北京场，三轮技术+一轮HR面经(计算机视觉算法岗) https://www.nowcoder.com/discuss/273695 
+【百度】百度现场面一二面面经（二面挂） https://www.nowcoder.com/discuss/273633 
+【百度】百度算法面经 https://www.nowcoder.com/discuss/273306 
+【华为、OPPO、科大讯飞、农行】面经分享 https://www.nowcoder.com/discuss/273581 
+【京东、小米、腾讯、华为、VIVO、深信服】终于上岸，总结一波秋招 https://www.nowcoder.com/discuss/273692 
+【明略科技】明略算法凉经 https://www.nowcoder.com/discuss/272722 
+【招银网络】招银网络算法岗面经 https://www.nowcoder.com/discuss/273584 
+【中科星图】中科星图面经 https://www.nowcoder.com/discuss/272772 
+【58】58同城 算法一二面 https://www.nowcoder.com/discuss/269190 
+【VIVO】vivo 机器学习算法工程师（互联网方向）面经 https://www.nowcoder.com/discuss/269995 
+【中新赛克】中新赛克笔试面试 https://www.nowcoder.com/discuss/270313 
+【大华】大华一面凉经 https://www.nowcoder.com/discuss/267387 
+【京东】京东算法上海现场面经(9.18-9.19) https://www.nowcoder.com/discuss/267488 
+【京东】热乎的京东算法岗面经 https://www.nowcoder.com/discuss/267177 
+【美团】美团一面凉经 https://www.nowcoder.com/discuss/267490 
+【拼多多】拼多多算法oc https://www.nowcoder.com/discuss/266617 
+【商汤】热乎的商汤面筋，大家不来一碗？ https://www.nowcoder.com/discuss/267852 
+【明略科技】明略科技算法工程师现场面面经 https://www.nowcoder.com/discuss/265795 
+【依图科技】依图科技CV算法现场面 三面凉经 https://www.nowcoder.com/discuss/266137 
+【旷视科技】旷视计算机视觉算法工程师二面挂经 https://www.nowcoder.com/discuss/261742 
+【乐信】乐信AI工程师二面水经 https://www.nowcoder.com/discuss/261746 
+【明略】明略算法岗面经 https://www.nowcoder.com/discuss/261529 
+【阿里】阿里巴巴 饿了么 算法一面 https://www.nowcoder.com/discuss/260752 
+【招银】热乎的招银网络科技算法岗面经 https://www.nowcoder.com/discuss/260851 
+【百度、寒武纪、作业帮、科大讯飞、追一科技、腾讯】NLP and 机器学习面经，回馈牛客 https://www.nowcoder.com/discuss/257607 
+【百度、腾讯、美团、拼多多】百度、腾讯、美团、pdd面经 https://www.nowcoder.com/discuss/256725 
+【旷视科技】旷世二面凉经，算法 https://www.nowcoder.com/discuss/258479 
+【美团】美团算法岗面经 https://www.nowcoder.com/discuss/256642 
+【图森】图森未来-感知算法工程师-面经 https://www.nowcoder.com/discuss/258292 
+【小米】分享一个nlp算法小米二面凉经 https://www.nowcoder.com/discuss/258211 
+【云从】云从cv凉面 https://www.nowcoder.com/discuss/257748 
+【360】360算法面经：一面轻松，二面开始基本就挂了。 https://www.nowcoder.com/discuss/255303 
+【拼多多】pdd一面凉经 https://www.nowcoder.com/discuss/255299 
+【小米】小米 nlp 算法二面 https://www.nowcoder.com/discuss/255486 
+【小米】小米算法岗凉的透透的凉经 https://www.nowcoder.com/discuss/254970 
+【小米】热乎的小米机器学习面经奉上，攒一波人品求面试过 https://www.nowcoder.com/discuss/254923 
+【华为】华为面试 https://www.nowcoder.com/discuss/252105 
+【招银】招银凉经——算法 https://www.nowcoder.com/discuss/252842 
+【广发】广发研发中心面试记录 https://www.nowcoder.com/discuss/250660 
+【华为】2020华为面经-西安站 https://www.nowcoder.com/discuss/251302 
+【拼多多】收到拼多多offer call和意向书，贡献一波面经 https://www.nowcoder.com/discuss/250434 
+【中兴】中兴图像算法面经（哈尔滨） https://www.nowcoder.com/discuss/250532 
+【百度】百度 算法实习 https://www.nowcoder.com/discuss/248199 
+【寒武纪】寒武纪深度学习解决方案工程师 https://www.nowcoder.com/discuss/248823 
+【寒武纪】九月份首面：寒武纪 深度学习框架研发工程师（一面） https://www.nowcoder.com/discuss/248781 
+【美团】美团点评机器学习面经，发面经求offer！！ https://www.nowcoder.com/discuss/249723 
+【拼多多】拼多多oc + 面经 + 一些感想 https://www.nowcoder.com/discuss/247965 
+【依图、海康、商汤、大疆、字节跳动】秋招小结：感受+面经（CV算法岗） - 09.07 https://www.nowcoder.com/discuss/248664 
+【有赞】有赞 算法 一面 https://www.nowcoder.com/discuss/248772 
+【有赞】有赞一面凉经（机器学习算法） https://www.nowcoder.com/discuss/247866 
+【中兴】中兴算法工程师现场面面经 https://www.nowcoder.com/discuss/249596 
+【ThoughtWork】Thoughtworks面经分享 https://www.nowcoder.com/discuss/246188 
+【大华】大华提前批面经(offer) https://www.nowcoder.com/discuss/246171 
+【竞技世界】竞技世界面经 https://www.nowcoder.com/discuss/247099 
+【农行】陕西农行ABC 一面 https://www.nowcoder.com/discuss/246535 
+【商汤科技】商汤二面凉经，赞人品 https://www.nowcoder.com/discuss/246626 
+【小米】小米面经 https://www.nowcoder.com/discuss/247482 
+【百度】手百feed流推荐算法工程师三面面经 https://www.nowcoder.com/discuss/245284 
+【大华】大华算法面经 https://www.nowcoder.com/discuss/245023 
+【京东】京东算法岗面经 https://www.nowcoder.com/discuss/245037 
+【腾讯】腾讯wxg推荐算法工程师三面面经 https://www.nowcoder.com/discuss/245257 
+【作业帮】作业帮 20届毕业生 已经面完HR面 https://www.nowcoder.com/discuss/245347 
+【BIGO】BIGO 计算机视觉一面 https://www.nowcoder.com/discuss/244080 
+【拼多多、依图、云从科技、美团、海康、欢聚时代、百度、追一科技、字节跳动】非科班渣硕秋招面经和总结 https://www.nowcoder.com/discuss/243926 
+【依图、科大讯飞】最近两个NLP面经(依图+讯飞) https://www.nowcoder.com/discuss/244412 
+【网易、浦发、360、小米、猿辅导】总结下这段时间的面经，算法岗，同时许愿offer https://www.nowcoder.com/discuss/243252 
+【360、陌陌、字节跳动】【360/陌陌/字节跳动面试复盘】总结不足，继续向前！ https://www.nowcoder.com/discuss/242808 
+【广联达】广联达面筋双手奉上！！！ https://www.nowcoder.com/discuss/242943 
+【猿辅导】猿辅导CV上岸面经 https://www.nowcoder.com/discuss/242340 
+【拼多多】pdd开奖 https://www.nowcoder.com/discuss/242325 
+【BIGO】BIGO计算机视觉一面凉经8.30 https://www.nowcoder.com/discuss/239639 
+【哔哩哔哩】b站算法凉经 https://www.nowcoder.com/discuss/239826 
+【百度，有道，腾讯】一些算法面经（百度，有道，腾讯） https://www.nowcoder.com/discuss/240136 
+【海康】海康威视面经 https://www.nowcoder.com/discuss/239336 
+【京东】京东算法一面凉经 https://www.nowcoder.com/discuss/241230 
+【字节跳动】字节跳动 ai lab cv工程师 https://www.nowcoder.com/discuss/239350 
+【字节跳动】字节跳动三面（凉） https://www.nowcoder.com/discuss/241121 
+【360】360算法岗面经 https://www.nowcoder.com/discuss/238749 
+【360】360商业化广告8.28面经 https://www.nowcoder.com/discuss/238403 
+【BIGO】bigo NLP算法工程师面试贴 https://www.nowcoder.com/discuss/238781 
+【虹软】虹软-视觉算法-面经 https://www.nowcoder.com/discuss/238556 
+【云从科技】云从科技-机器学习岗-2技术面+1hr面 https://www.nowcoder.com/discuss/238351 
+【字节跳动】还愿，顺便附上头条面筋 https://www.nowcoder.com/discuss/238718 
+【滴滴】滴滴算法面经 https://www.nowcoder.com/discuss/237408 
+【阿里】面试体验极其难受的阿里算法岗面经 https://www.nowcoder.com/discuss/237667 
+【拼多多】拼多多武汉开奖了（NLP面经） https://www.nowcoder.com/discuss/237513 
+【百度、滴滴、阿里】互联网公司算法面经（希望给大家提供一点帮助） https://www.nowcoder.com/discuss/236441 
+【京东】京东 面经cv方向 https://www.nowcoder.com/discuss/235437 
+【小米】小米搜索算法转正面试 https://www.nowcoder.com/discuss/235165 
+【字节跳动】字节跳动 头条 算法 面经 已拿offer意向书 https://www.nowcoder.com/discuss/235500 
+【作业帮】作业帮1,2,3面面经（不包含hr面） https://www.nowcoder.com/discuss/235791 
+【360】360机器学习工程师面经 https://www.nowcoder.com/discuss/234803 
+【小米】小米-机器学习算法工程师-一面面经 https://www.nowcoder.com/discuss/234961 
+【360】360 搜索广告算法工程师一面凉经 https://www.nowcoder.com/discuss/234108 
+【华为】华为 人工智能 面经 https://www.nowcoder.com/discuss/233633 
+【拼多多】拼多多算法 一 二面经 https://www.nowcoder.com/discuss/233828 
+【百度、网易】【百度】三面+【网易】二面 算法面经 https://www.nowcoder.com/discuss/231327 
+【华为】华为面经 粤港澳地区优招 https://www.nowcoder.com/discuss/232187 
+【深信服】【深信服算法工程师一面-复盘】-希望能有二面 https://www.nowcoder.com/discuss/232192 
+【有钻】有赞算法面经 https://www.nowcoder.com/discuss/232844 
+【字节跳动、蘑菇街】字节跳动，蘑菇街凉面 https://www.nowcoder.com/discuss/23***8 
+【寒武纪、作业帮、百度、腾讯、拼多多、蘑菇街】算法工程师面经+少量后端内容 2019年8月 BAT面经都有 https://www.nowcoder.com/discuss/231656 
+【地平线】2020地平线提前批算法面经（凉经） https://www.nowcoder.com/discuss/230211 
+【旷视科技】旷视2020校招-提前批-算法面经 https://www.nowcoder.com/discuss/229537 
+【猿辅导】猿辅导 计算机视觉算法岗一面面经（发面精，攒人品） https://www.nowcoder.com/discuss/229500 
+【作业帮、腾讯】作业帮NLP面试+腾讯NLP面试 https://www.nowcoder.com/discuss/230234 
+【百度】百度搜索岗视频内容搜索算法一面二面面试记录 https://www.nowcoder.com/discuss/228452 
+【贝壳】贝壳 算法凉经 https://www.nowcoder.com/discuss/228774 
+【阿里】阿里 机器学习算法岗 一面 https://www.nowcoder.com/discuss/228866 
+【欢聚时代】欢聚时代二面整体GG，但貌似还有第三面 https://www.nowcoder.com/discuss/228449 
+【美团】20届秋招美团算法凉经 https://www.nowcoder.com/discuss/228890 
+【星环科技】星环科技NLP电话面试 https://www.nowcoder.com/discuss/228772 
+【云从科技】2020提前批云从面经 https://www.nowcoder.com/discuss/229326 
+【云从科技】计算机视觉面经之云从科技(offer) https://www.nowcoder.com/discuss/229031 
+【云从科技】计算机视觉面经之tplink(offer) https://www.nowcoder.com/discuss/229028 
+【追一科技】追一科技一二面凉凉经 算法 对抗样本 https://www.nowcoder.com/discuss/228765 
+【字节跳动】字节跳动-ailab-视觉算法面经 https://www.nowcoder.com/discuss/229358 
+【百度】百度 深度学习平台部 凉经 https://www.nowcoder.com/discuss/227906 
+【美团】美团机器学习一面面经 https://www.nowcoder.com/discuss/228061 
+【浦发】浦发面经-上海 https://www.nowcoder.com/discuss/227818 
+【商汤科技】【面试】商汤科技 - CV研究员 https://www.nowcoder.com/discuss/227554 
+【深信服】深信服一面面经 https://www.nowcoder.com/discuss/228067 
+【腾讯】腾讯后台一面面(liang)经 https://www.nowcoder.com/discuss/227601 
+【网易】网易云音乐面经？？？ https://www.nowcoder.com/discuss/227605 
+【网易】网易游戏互娱，人工智能岗(Cv方向)一面面经 https://www.nowcoder.com/discuss/227344 
+【云从科技】云从上海计算机视觉面经 https://www.nowcoder.com/discuss/228102 
+【云从科技】云从科技-计算机视觉算法工程师-面经 https://www.nowcoder.com/discuss/227716 
+【追一科技】追一科技 知识图谱算法岗 凉经 https://www.nowcoder.com/discuss/227904 
+【追一科技】追一 NLP凉经 https://www.nowcoder.com/discuss/227752 
+【字节跳动】字节跳动算法岗一二面面经 https://www.nowcoder.com/discuss/227743 
+【作业帮】作业帮NLP面经 https://www.nowcoder.com/discuss/227552 
+【地平线】地平线面经 https://www.nowcoder.com/discuss/226965 
+【拼多多】拼多多 2020.08.17 算法岗面经 https://www.nowcoder.com/discuss/226906 
+【字节跳动】字节跳动算法工程师岗一二三面经 https://www.nowcoder.com/discuss/226960 
+【百度】百度提前批机器学习算法二面面经 https://www.nowcoder.com/discuss/226065 
+【百度,字节跳动,美团】秋招上岸，回馈牛友一波面经 https://www.nowcoder.com/discuss/226526 
+【阿里】阿里一面 https://www.nowcoder.com/discuss/225972 
+【海康】8月17 20:30 海康威视 算法一面凉经 34分钟 https://www.nowcoder.com/discuss/226298 
+【虎牙】虎牙多媒体算法视频一面 https://www.nowcoder.com/discuss/225339 
+【拼多多】拼多多图像算法凉经 https://www.nowcoder.com/discuss/225968 
+【深信服】2020深信服提前批面经（凉经） https://www.nowcoder.com/discuss/226440 
+【网易】网易云机器学习一面36min https://www.nowcoder.com/discuss/225454 
+【依图科技】依图科技-算法-计算机视觉【面经】 https://www.nowcoder.com/discuss/225571 
+【优酷】阿里优酷机器学习岗位一面面经，虽然希望不要凉，但是估计已凉 https://www.nowcoder.com/discuss/225737 
+【猿辅导】猿辅导二面面经 https://www.nowcoder.com/discuss/225338 
+【字节跳动】字节跳动算法二面凉经 https://www.nowcoder.com/discuss/226706 
+【字节跳动】字节二面凉经 https://www.nowcoder.com/discuss/226657 
+【字节跳动】字节跳动面试一面凉凉 https://www.nowcoder.com/discuss/226622 
+【字节跳动】字节跳动算法岗一面凉经 https://www.nowcoder.com/discuss/226619 
+【作业帮】2020作业帮提前批面经（凉经） https://www.nowcoder.com/discuss/226439 
+【大华】浙江大华凉凉凉面经，我不配学算法 https://www.nowcoder.com/discuss/224604 
+【华为】华为，愉快的面经 https://www.nowcoder.com/discuss/224977 
+【拼多多】PDD图像算法一面凉经 https://www.nowcoder.com/discuss/224360 
+【依图科技】依图科技SP专场算法岗面经 https://www.nowcoder.com/discuss/224757 
+【阿里】阿里云机器学习岗一面面经 https://www.nowcoder.com/discuss/223799 
+【蘑菇街】蘑菇街算法一面 https://www.nowcoder.com/discuss/222765 
+【拼多多】拼多多一面 https://www.nowcoder.com/discuss/222772 
+【腾讯】腾讯 一面 面经 https://www.nowcoder.com/discuss/222541 
+【依图】依图 算法 二面凉经 https://www.nowcoder.com/discuss/222710 
+【猿辅导】猿辅导算法一面面经 https://www.nowcoder.com/discuss/222638 
+【京东】【面经】京东零售 - 搜索与推荐平台部 - 算法岗 https://www.nowcoder.com/discuss/221822 
+【旷视科技】旷视提前批（算法研究员，3轮技面+HR面+终面） https://www.nowcoder.com/discuss/222073 
+【美团】美团机器学习视频面试一面面经(提前批) https://www.nowcoder.com/discuss/222018 
+【阿里】阿里大文娱算法一面凉经 https://www.nowcoder.com/discuss/221185 
+【猿辅导】猿辅导算法岗一面凉经 https://www.nowcoder.com/discuss/221479 
+【Shopee】shopee 一二面经 https://www.nowcoder.com/discuss/220443 
+【滴滴】滴滴出行 提前批SP专场 算法工程师 三面面经 https://www.nowcoder.com/discuss/220938 
+【格力】格力人工智能岗位提前批电话面试 https://www.nowcoder.com/discuss/219493 
+【京东】京东 提前批 推荐与搜索平台 算法三面 面经 https://www.nowcoder.com/discuss/219957 
+【科大讯飞】科大讯飞AI研究院内推一面凉经 https://www.nowcoder.com/discuss/219638 
+【旷视】旷视面经 https://www.nowcoder.com/discuss/221103 
+【旷视科技】旷视slam岗秋招面经 https://www.nowcoder.com/discuss/219601 
+【旷视科技】旷视提前批算法面经（3技术面+1交叉技术面+hr面+终面） https://www.nowcoder.com/discuss/220004 
+【拼多多】拼多多算法一面面经 https://www.nowcoder.com/discuss/220011 
+【拼多多】拼多多 提前批算法岗 南京现场面三轮面经！！！ https://www.nowcoder.com/discuss/220591 
+【拼多多】拼多多学霸批 算法工程师面经 https://www.nowcoder.com/discuss/220587 
+【拼多多】武汉拼多多算法工程师面经 https://www.nowcoder.com/discuss/220959 
+【拼多多】拼多多武汉现场面经 https://www.nowcoder.com/discuss/220921 
+【腾讯】腾讯一面来了。 https://www.nowcoder.com/discuss/220529 
+【猿辅导】【猿辅导】深度学习算法工程师-秋招首面-过 https://www.nowcoder.com/discuss/221035 
+【字节跳动】头条提前批算法面经（2技术面+1leader面） https://www.nowcoder.com/discuss/220966 
+【百度】百度推荐技术平台一面凉经 https://www.nowcoder.com/discuss/218722 
+【图森未来】图森未来感知组计算机视觉算法面经 https://www.nowcoder.com/discuss/218937 
+【追一科技】【追一科技】视觉算法二面和CTO面 https://www.nowcoder.com/discuss/218919 
+【字节跳动】头条南京后端上岸 https://www.nowcoder.com/discuss/218650 
+【顺丰科技】顺丰 机器学习一面 https://www.nowcoder.com/discuss/218219 
+【作业帮】【作业帮NLP】成功面筋 https://www.nowcoder.com/discuss/218590 
+【作业帮】作业帮 视觉算法工程师 面经 https://www.nowcoder.com/discuss/218362 
+【作业帮】作业帮 机器学习算法面经 https://www.nowcoder.com/discuss/218216 
+【OPPO】扔出面经求offer https://www.nowcoder.com/discuss/217402 
+【百度】百度提前批NLP算法三面面经 https://www.nowcoder.com/discuss/217396 
+【欢聚时代】欢聚时代-视频编解码算法工程师（一面） https://www.nowcoder.com/discuss/217204 
+【快手】快手2020届提前批面经--推荐算法工程师 https://www.nowcoder.com/discuss/217487 
+【诺瓦】诺瓦软件开发SP专场凉经 https://www.nowcoder.com/discuss/217753 
+【拼多多】拼多多学霸批NLP面经 https://www.nowcoder.com/discuss/217515 
+【追一科技】追一科技机器学习算法工程师面经 https://www.nowcoder.com/discuss/217585 
+【字节跳动】收到头条意向书，分享一点面经 https://www.nowcoder.com/discuss/217326 
+【阿里】阿里 达摩院 cv 算法 面经 https://www.nowcoder.com/discuss/216797 
+【拼多多】拼多多提前批算法工程师面经 https://www.nowcoder.com/discuss/216469 
+【字节跳动】字节跳动ailab面经 https://www.nowcoder.com/discuss/216993 
+【字节跳动】字节跳动 算法 已拿意向书 https://www.nowcoder.com/discuss/216672 
+【阿里、百度、京东】20校招AI算法岗（目前阿里+百度+京东offer）持续更新 https://www.nowcoder.com/discuss/216117 
+【寒武纪】寒武纪深度学习三面面经 https://www.nowcoder.com/discuss/216007 
+【欢聚时代】欢聚时代机器学习算法工程师一面 https://www.nowcoder.com/discuss/215792 
+【京东】京东广告部 一面面经 https://www.nowcoder.com/discuss/215667 
+【拼多多】拼多多提前批算法工程师面经 https://www.nowcoder.com/discuss/216469 
+【依图、旷视】[面经] 依图-旷视cv算法面经 https://www.nowcoder.com/discuss/215800 
+【优酷】阿里优酷算法工程师电话一面面经 https://www.nowcoder.com/discuss/215907 
+【云从科技】云从机器学习面经 https://www.nowcoder.com/discuss/215651 
+【字节跳动】字节跳动算法岗提前批面经 https://www.nowcoder.com/discuss/215883 
+【字节跳动】字节跳动提前批ailab面经 https://www.nowcoder.com/discuss/215858 
+【作业帮】作业帮CV一面 https://www.nowcoder.com/discuss/215679 
+【作业帮】作业帮一面凉经 https://www.nowcoder.com/discuss/216131 
+【作业帮】作业帮nlp面经 https://www.nowcoder.com/discuss/215140 
+【快手】快手提前批 商业化部门三面 机器学习算法 广告算法 面经 https://www.nowcoder.com/discuss/213940 
+【腾讯】腾讯CDG社交广告一面头条Data四面 面经 https://www.nowcoder.com/discuss/213960 
+【作业帮】作业帮一面 https://www.nowcoder.com/discuss/214657 
+【北京智云视图】北京智云视图算法工程师面试经历 https://www.nowcoder.com/discuss/213750 
+【顺丰】顺丰科技视觉算法岗面经 https://www.nowcoder.com/discuss/213290 
+【顺丰】顺丰视频面经——视觉算法 https://www.nowcoder.com/discuss/213283 
+【顺丰】顺丰 运筹优化算法工程师 一面经 https://www.nowcoder.com/discuss/213263 
+【顺丰】顺丰科技人工智能机器学习算法视频面经 https://www.nowcoder.com/discuss/213259 
+【顺丰】顺丰科技人工智能机器学习算法视频面经 https://www.nowcoder.com/discuss/213820 
+【顺丰】AI&机器学习突击面试【顺丰科技】 https://www.nowcoder.com/discuss/213816 
+【字节跳动】头条算法提前批三面面经 https://www.nowcoder.com/discuss/213671 
+【字节跳动】字节跳动AI lab 三面记录 https://www.nowcoder.com/discuss/213726 
+【百度】百度 推荐技术平台 算法 凉经 https://www.nowcoder.com/discuss/212861 
+【字节跳动】字节跳动，二面问题 https://www.nowcoder.com/discuss/212922 
+【字节跳动】字节跳动，提前批一面问题 https://www.nowcoder.com/discuss/212913 
+【巨人网络】巨人网络-算法岗-一面 https://www.nowcoder.com/discuss/212554 
+【字节跳动】还愿，收到字节跳动提前批算法岗offer了 https://www.nowcoder.com/discuss/212439 
+【字节跳动】回馈牛客，字节算法三面许愿求offer https://www.nowcoder.com/discuss/211763 
+【作业帮】深夜-作业帮NLP凉面 https://www.nowcoder.com/discuss/211426 
+【作业帮】作业帮_北京_算法岗_sp https://www.nowcoder.com/discuss/212220 
+【百度】百度凤巢广告算法提前批三面面经 https://www.nowcoder.com/discuss/211954 
+【图森】图森_北京_感知算法研究员_技术面 https://www.nowcoder.com/discuss/211262 
+【中兴】中兴_南京_计算机视觉算法_技术面 https://www.nowcoder.com/discuss/211261 
+【追一科技】追一科技_深圳_视觉算法工程师面经 https://www.nowcoder.com/discuss/211258 
+【字节跳动】深圳抖音图像图形算法三面面经(已获意向书) https://www.nowcoder.com/discuss/211382 
+【字节跳动】字节AiLab CV 面经，感觉凉透了 https://www.nowcoder.com/discuss/211352 
+【字节跳动】字节跳动 AILab 二面记录 https://www.nowcoder.com/discuss/211174 
+【作业帮】作业帮 机器学习算法 面经 https://www.nowcoder.com/discuss/211326 
+【乐鑫】乐鑫通信算法一面hr面面经 https://www.nowcoder.com/discuss/210961 
+【字节跳动】字节跳动提前批后端，刚拿意向书，分享一下面经 https://www.nowcoder.com/discuss/210872 
+【字节跳动】字节跳动计算机视觉算法面经 https://www.nowcoder.com/discuss/210829 
+【百度】百度提前批算法岗四小时面试记录 https://www.nowcoder.com/discuss/210313 
+【百度】百度nlp一面 https://www.nowcoder.com/discuss/210299 
+【阿里】阿里文娱提前批 视觉算法岗 https://www.nowcoder.com/discuss/209671 
+【科大讯飞】【科大讯飞】计算机视觉一面面经 https://www.nowcoder.com/discuss/210056 
+【快手】0723快手 Openday社区科学部 算法工程师面经 https://www.nowcoder.com/discuss/210333 
+【旷视科技】旷视算法研究员一面凉经 https://www.nowcoder.com/discuss/210569 
+【商汤科技】商汤20校招CV算法研究员面经【三面+HR面】 https://www.nowcoder.com/discuss/209857 
+【依图】依图一面 https://www.nowcoder.com/discuss/210550 
+【追一科技】【追一科技】视觉算法一面凉经 https://www.nowcoder.com/discuss/210063 
+【字节跳动】[字节跳动/头条] 算法提前批三轮面经，前来回馈广大牛油们 https://www.nowcoder.com/discuss/210036 
+【字节跳动】字节跳动2020届提前批 AI Lab cv 三面视频面 https://www.nowcoder.com/discuss/210508 
+【OPPO】OPPO西安 机器学习凉凉经 https://www.nowcoder.com/discuss/206792 
+【戴尔】Dell EMC数据保护部门实习生面试 https://www.nowcoder.com/discuss/207579 
+【多益网络】多益面试（人工智能） https://www.nowcoder.com/discuss/208550 
+【多益网络】多益算法奇经 https://www.nowcoder.com/discuss/209251 
+【阿里】阿里大文娱 机器学习面经 https://www.nowcoder.com/discuss/209171 
+【阿里】阿里一面 https://www.nowcoder.com/discuss/209000 
+【阿里】阿里算法面经 https://www.nowcoder.com/discuss/209306 
+【图森】2-图森未来@Beijing 凉经-攒人品 https://www.nowcoder.com/discuss/208586 
+【字节跳动】字节跳动 图像图像一面面经 https://www.nowcoder.com/discuss/207221 
+【字节跳动】字节跳动算法岗三面面经 https://www.nowcoder.com/discuss/207105 
+【字节跳动】字节跳动提前批算法工程师面经 https://www.nowcoder.com/discuss/207092 
+【字节跳动】OPPO视频面（NLP算法），凉经 https://www.nowcoder.com/discuss/206740 
+【字节跳动】头条抖音互娱-图形图像一二三面 https://www.nowcoder.com/discuss/207369 
+【字节跳动】字节跳动头条研发算法一面 https://www.nowcoder.com/discuss/207317 
+【字节跳动】算法岗提前批凉经【字节跳动+京东】 https://www.nowcoder.com/discuss/207287 
+【字节跳动】字节跳动一面凉经！ https://www.nowcoder.com/discuss/207749 
+【字节跳动】头条 机器学习算法一面 https://www.nowcoder.com/discuss/207712 
+【字节跳动】头条AILab一面面经 https://www.nowcoder.com/discuss/208289 
+【字节跳动】头条后台二面面经 https://www.nowcoder.com/discuss/208881 
+【字节跳动】字节跳动算法工程师面经+个人疑问 https://www.nowcoder.com/discuss/209478 
+【作业帮】作业帮一面，二面。估计二面已凉 https://www.nowcoder.com/discuss/208777 
+【作业帮】两次作业帮凉经 https://www.nowcoder.com/discuss/208481 
+【作业帮】作业帮nlp面经 https://www.nowcoder.com/discuss/208986 
+【京东】京东提前批算法工程师电面面经 https://www.nowcoder.com/discuss/206186 
+【字节跳动】字节跳动 AILab提前批算法工程师面经(已收到offer) https://www.nowcoder.com/discuss/206226 
+【字节跳动】字节跳动CV算法一面凉经 https://www.nowcoder.com/discuss/206593 
+【字节跳动】今日头条 多媒体开发(视频架构)面经 https://www.nowcoder.com/discuss/206578 
+【OPPO】oppo提前批 机器学习 一面凉经 https://www.nowcoder.com/discuss/205699 
+【OPPO】oppo提前批机器学习岗面经 https://www.nowcoder.com/discuss/205955 
+【OPPO】成都oppo机器学习算法工程师面经 https://www.nowcoder.com/discuss/205841 
+【OPPO】OPPO 视觉算法一二三面 https://www.nowcoder.com/discuss/205472 
+【OPPO】OPPO--提前批--机器学习--面经 https://www.nowcoder.com/discuss/205467 
+【多益网络】多益网络-人工智能岗面试 https://www.nowcoder.com/discuss/205848 
+【字节跳动】【字节跳动算法岗提前批1+2视频面】趁热分享 https://www.nowcoder.com/discuss/205964 
+【字节跳动】头条图形图像一面面筋 https://www.nowcoder.com/discuss/205864 
+【字节跳动】字节跳动ai lab cv算法面经（我来反馈攒人品了） https://www.nowcoder.com/discuss/205843 
+【字节跳动】字节跳动 Data 算法工程师 广告/AML 提前批3面面经 https://www.nowcoder.com/discuss/205736 
+【字节跳动、百度、京东、滴滴、】菜鸡总结暑期实习求职经历（附部分面经 https://www.nowcoder.com/discuss/205718 
+【字节跳动】说说自己的字节跳动EE部门一面凉经，以及面试官给我的三连击！ https://www.nowcoder.com/discuss/206106 
+【腾讯】腾讯光子技术中心 日常实习CV方向面筋 https://www.nowcoder.com/discuss/206089 
+【字节跳动】头条算法最新凉经 https://www.nowcoder.com/discuss/206065 
+【字节跳动】【字节跳动算法岗提前批1+2视频面】趁热分享 https://www.nowcoder.com/discuss/205964 
+【OPPO】oppo提前批机器学习岗面经 https://www.nowcoder.com/discuss/205955 
+【Tplink】2020届视觉算法菜鸡的秋招求职之路(面经，持续更新) https://www.nowcoder.com/discuss/205231 
+【百度】2019.7.5百度生态搜索质量部 提前批 面试题回忆 https://www.nowcoder.com/discuss/203473 
+【百度】百度搜索部提前批一面 https://www.nowcoder.com/discuss/204597 
+【多益网络】多益网络面经 https://www.nowcoder.com/discuss/204628 
+【多益网络】多益面经（人工智能） https://www.nowcoder.com/discuss/205251 
+【多益网络】多益网络，2019年人工智能与大数据研发岗位面试 https://www.nowcoder.com/discuss/204993 
+【阿里】阿里NLP面经 https://www.nowcoder.com/discuss/205021 
+【映客直播】已拿提前批offer 映客笔经加面经 https://www.nowcoder.com/discuss/204240 
+【中兴】中兴通讯2020届校园招聘提前批面经（算法工程师） https://www.nowcoder.com/discuss/203584 
+【字节跳动】记一次十分惨烈的头条一面 https://www.nowcoder.com/discuss/203454 
+【字节跳动】头条机器学习算法岗面试记录 https://www.nowcoder.com/discuss/205260 
+投资拓展岗
+【保利】保利发展-投资拓展岗-校招经验分享 https://www.nowcoder.com/discuss/351495 
+【华发】华发股份投资拓展岗校招面经 https://www.nowcoder.com/discuss/351516
+
+---
+
+## 国企面经（多家）
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2020-01-03 ｜ [原文链接](https://www.nowcoder.com/discuss/353155999781560320)
+
+秋招告一段落了，作为一个只想拿户口的孩子，简历只投了国企，也面试了很多家，算有些经验了，在此分享给大家。
+
+ 
+ 楼主秋招基本都是裸的，因为开始是打算读博士的，后来 因为一些原因找工作了，就没准备。
+
+ 
+ 面了国家电网，航天科工二院，中国电信北研院，中船重工北京一个研究院，中国邮政总部，中电科15所，中债登，全部通过，下面详细讲讲各家面试
+
+ 
+ 
+
+ 
+ 【国家电网电子商务公司】【开发岗】 
+
+ 
+ 秋招面的第一家公司，地点在北京西站附近的一个还比较高大上的写字楼，面试是群面，对面四个面试官，10个学生坐对面，面试官随机找人问问题，问的问题基本是围绕简历，会有一些具体的技术问题，但也都是针对项目经历，真正做过的问题不大。最后面试官问了楼主，相比于其他人你有什么优势，我就说可能有实习经历，也不敢乱吹，太谦虚了，大家不要学我，要用于展示自己。
+
+ 
+ 
+
+ 
+ 【航天科工二院706】【开发岗】
+
+ 
+ 面试是单面，对面坐了四个人，在一个大会议室里，围绕简历进行提问，问了一些具体的问题，比如C++相较于其他语言有什么优势，不是很难，然后就是项目经历，还问了楼主导师是谁，可能和楼主学校合作比较多吧。
+
+ 
+ 
+
+ 
+ 【中国电信北研院】【算法岗】
+
+ 
+ 面试比较水，问了问项目经历、实习经历和论文，因为楼主有一篇通信领域的顶会的论文，围绕这个问了几句，感觉没什么难度。
+
+ 
+ 
+
+ 
+ 【中船重工北京某研究院】【算法岗】
+
+ 
+ 单面，大会议室，对面坐了有10个面试官，感觉应该是各个部门的leader吧，面试挺正式的，问了很多问题，主要是实习和论文，比如论文中某个东西具体是怎么实现的，还有实习中遇到最大的困难，怎么解决的等等，最后还问了家庭情况。
+
+ 
+ 
+
+ 
+ 【中国邮政总部】【IT技术岗】
+
+ 
+ 非常正式，要求穿正装，面试有两轮，第一轮是无领导小组讨论，楼主这是第一次参加无领导小组讨论，8个人进到一个圆桌会议室，挨着坐在一边，三位面试官坐在另一边。面试开始前会没人发一张纸，上面写了一个具体问题，比如邮政快递遇到的问题等等，下面有几个解决方案和备选项，需要先用3分钟阅读，然后每个人发表一个意见，之后开始讨论，小组需要讨论出一个统一意见，过程中需要有人计时，同时要注意记录，最后要有一个人汇报，然后面试官一个一个进行单面，问无领导讨论中你的表现如何，然后就是问一些经历了，过程大致就是这样。下面说经验，第一次肯定会紧张，最开始发表意见时可以先听别人的发言，然后自己扩展一下，小组讨论的时候一定要主动说话参与讨论，最好的就是提一两个新颖的idea，这样会让面试官记住你，如果自己总结能力不行，就不要总结，多提idea就好了。无领导过了大概一周多，就是二轮，主要问一些项目经历，没什么好多说的。
+
+ 
+ 
+
+ 
+ 【中电科15所】【开发岗】
+
+ 
+ 两轮面试。第一轮形式比较随意，在他们公司的地下餐厅面试的，不同部门在不同的桌子上，去了hr会提前给你分好面试的部门，但表现好的话hr也会让你面不同的部门，楼主面了四个部门，都过了，主要就是项目经历和实习经历，感觉不难，他家面试比较看学校。第二轮一周后通知，是部门领导面，是部门主任，人都很好很和蔼，主要聊一下未来发展和综合素质什么的，没难度。
+
+ 
+ 
+
+ 
+ 【中债登金科】【开发岗】
+
+ 
+ 难度最大的公司了可以说是。签约会说公司收了2w份网申简历最后招了70个人，笔试就刷了大部分人，行测，特别难，楼主运气比较好，没准备都蒙的，可能蒙的都对了。言归正传说面试，面试只有一上午，在金融街，早上去了还提供了早餐很贴心，首先无领导，进去给个题目，小组分成两组，正反两方，看完题讨论后开始辩论，气氛紧张刺激，然后辩论完又两组合并回一个组，讨论出最终的一个意见，最后整个组推我总结，我试了一下发现效果不太好因为是第一次，然后果断把机会让给一个女生，感觉她总结的比较好，整体比较顺利，经验的话就是多发言，多提idea，注意时间。无领导后单面，非常正式，8个面试官，问的问题很具体，算半结构化，主要也是围绕简历，问实习，问最难忘的项目经历，问以后的发展意向，问有哪些offer等等，难度较大，但面试官人都很好，会让你感觉很舒服。
+
+ 
+ 
+
+ 
+ 还有一些面试没有去参加，其中不乏中海油总部等福利单位，但由于精力有限，总得学会舍弃。秋招之路之于楼主来说并不算坎坷，总体算比较顺利，究其原因，有三点：1.比较能说，面试遇到困难时总能通过一张嘴化解，其实没多少真本事；2.有两个比较好的实习，所以实习非常重要，大家要重视；3.有两篇顶会论文，遇到匹配的岗位，很好吹。至于项目经历，越多越好吧，但要有拿得出手的，各种小项目就不要说了。国企面试，看人看学校看经历，这三点都很重要，有时候并不会在乎你专业能力多么强，更看重综合素质。当然，长相很加分，最后一个单位面试，真的是好多帅哥美女。
+
+ 
+ 
+
+ 
+ 户口的问题，基本本硕211以上才有机会拿户口。
+
+ 
+ 
+
+ 
+ 大家秋招都不容易，把经验分享给大家，也希望大家都找到心仪的工作，因为楼主十分理解大家在找寻信息时的焦急，欢迎评论，我会及时更新大家的疑问。第一次发帖，没什么排版，大家就将就看啦。
 
 ---
