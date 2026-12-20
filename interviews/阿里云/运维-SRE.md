@@ -1150,6 +1150,454 @@ kubectl port-forward
 
 ---
 
+## 云计算基础架构工程师面试终极准备指南（OpenStack 背景专属）
+
+来源：掘金 ｜ 类型：面经 ｜ 发布：2026-02-28 ｜ [原文链接](https://juejin.cn/post/7611432097544273947)
+
+适用人群 ：拥有多年 OpenStack 开发经验，目标岗位为云计算基础架构工程师（如阿里云、腾讯云、华为云、AWS、Azure 等）
+
+ 核心方向 ：计算 / 存储 / 网络三大组件的 设计、研发与优化 
+
+ 更新日期 ：2026 年 2 月
+
+ 
+ 
+ 一、认清岗位本质：云计算基础架构工程师 ≠ 运维工程师
+
+ ✅ 岗位核心职责（来自招聘 JD）
+
+ 
+ 设计并实现高可用、高性能的 云原生基础设施平台 
+
+ 深度参与 IaaS 层核心组件 （Nova, Cinder, Neutron, Ironic 等）的架构演进
+
+ 解决大规模集群下的 资源调度、性能瓶颈、故障自愈 问题
+
+ 推动 虚拟化 → 容器化 → Serverless 的技术融合
+
+ 
+ 
+ 💡 关键区别 ：
+
+ 
+ 运维岗 ：关注“如何部署/监控/排障”
+
+ 架构研发岗 ：关注“ 为什么这样设计？如何重构？如何超越？ ”
+
+ 
+ 
+ 
+ 二、以 OpenStack 为跳板，构建“云原生基础设施”知识体系
+
+ 你已有 OpenStack 经验，这是巨大优势！但需 跳出 OpenStack 框架 ，理解其背后通用的云计算原理。
+
+ 🧱 知识映射表：OpenStack → 通用云架构
+
+ OpenStack 组件 对应云服务 通用技术概念 面试考察点 Nova EC2 / ECS 虚拟机生命周期管理、调度器、热迁移 调度算法、NUMA 感知、GPU 直通 Cinder EBS / CBS 块存储、多后端、快照/克隆 存储性能隔离、QoS、分布式存储集成 Neutron VPC / ENI SDN、Overlay 网络、安全组 OVS/DVR 性能优化、eBPF 加速、SR-IOV Ironic Bare Metal 裸金属管理、PXE/IPMI、固件管理 硬件抽象层、零接触部署（ZTP） Glance AMI / 镜像服务 镜像格式、分层存储、缓存 镜像加速、安全扫描、OCI 兼容 
+ 
+ ✅ 你的策略 ：
+
+ “用 OpenStack 案例讲通用原理，再对比公有云实现差异” 
+
+ 
+ 
+ 三、分模块深度准备（附高频面试题）
+
+ 
+ 🔧 模块 1：计算（Compute）— 核心中的核心
+
+ 📌 必备知识
+
+ 
+ 虚拟化技术栈 ：KVM/QEMU 架构、vCPU 调度、内存 ballooning、大页内存
+
+ 容器与 VM 融合 ：Kata Containers、Firecracker、轻量级 hypervisor
+
+ 硬件加速 ：GPU/FPGA 直通（PCIe Passthrough）、SR-IOV、DPDK
+
+ 调度系统 ：Nova Scheduler filter/weigher、亲和性/反亲和性、资源超分
+
+ 
+ 💬 高频面试题（含回答思路）
+
+ 
+ Q1：Nova 的调度过程是怎样的？如何优化大规模集群的调度性能？ 
+
+ 答 ：
+
+ 
+ 
+ 流程 ：API → Placement（资源查询）→ Scheduler（Filter + Weigh）→ Conductor → Compute
+
+ 
+ 瓶颈 ：Placement 查询延迟、Filter 计算开销、DB 锁竞争
+
+ 
+ 优化 ：
+
+ 
+ 引入 缓存层 （如 Redis 缓存主机状态）
+
+ 异步调度 ：先预分配资源，后台校验
+
+ 分片调度 ：按 AZ 或资源池分片，减少全局锁
+
+ Placement 优化 ：使用更高效的索引（如 Elasticsearch 替代 MySQL）
+
+ 
+
+ 
+ 
+ 
+ Q2：如何实现虚拟机的热迁移（Live Migration）？遇到过哪些坑？ 
+
+ 答 ：
+
+ 
+ 
+ 原理 ：内存迭代拷贝 + 脏页追踪 + 切换（pre-copy/post-copy）
+
+ 
+ 关键参数 ： max_downtime , bandwidth 
+
+ 
+ 实战坑 ：
+
+ 
+ NUMA 不对齐 ：迁移后性能下降 → 启用 numa_live_migration 
+
+ 存储后端不支持 ：Ceph RBD 需启用 rbd live migration 
+
+ 网络中断 ：OVS 流表未同步 → 使用 DVR 或 SDN 控制器保证
+
+ 
+
+ 
+ 
+ 
+ Q3：如何看待 OpenStack 在 Serverless 时代的定位？ 
+
+ 答 ：
+
+ 
+ 
+ OpenStack 仍是 私有云 IaaS 基石 ，但需向上扩展：
+
+ 
+ 通过 Zun （容器服务）或 Kuryr （K8s 网络）对接 K8s
+
+ 将 Nova VM 作为 FaaS 底层运行时 （如 OpenWhisk on OpenStack）
+
+ 
+
+ 
+ 公有云趋势： VM + Container + Function 三层混合调度 
+
+ 
+ 
+ 
+ 💾 模块 2：存储（Storage）— 性能与可靠性的平衡
+
+ 📌 必备知识
+
+ 
+ 存储类型 ：块存储（Cinder）、文件存储（Manila）、对象存储（Swift）
+
+ 后端集成 ：Ceph（RBD）、LVM、NetApp、Dell EMC
+
+ 高级特性 ：快照链、克隆、加密、QoS（IOPS/带宽限制）
+
+ 性能调优 ：多队列（multiqueue）、io_uring、SPDK
+
+ 
+ 💬 高频面试题
+
+ 
+ Q4：Cinder 如何保证多挂载（multi-attach）场景下的数据一致性？ 
+
+ 答 ：
+
+ 
+ 
+ 前提 ：仅支持集群文件系统（如 GFS2、OCFS2）
+
+ 
+ 机制 ：
+
+ 
+ Cinder Driver 返回 multiattach = True 
+
+ Nova 在 attach 时传递 mountpoint 信息
+
+ 应用层负责协调 （OpenStack 不提供分布式锁）
+
+ 
+
+ 
+ 风险 ：普通 ext4/xfs 多挂载会导致 FS 损坏！
+
+ 
+ 
+ 
+ Q5：如何设计一个高性能的 Cinder Driver？ 
+
+ 答 ：
+
+ 
+ 异步化 ：所有操作非阻塞（如使用 asyncio）
+
+ 批量操作 ：支持 volume list/snapshot batch create
+
+ 元数据分离 ：volume metadata 存 DB，实际数据走直连（如 iSCSI）
+
+ 指标暴露 ：集成 Prometheus 监控 latency/IOPS
+
+ 
+ 
+ 
+ Q6：Ceph RBD 作为 Cinder 后端，如何优化小文件写性能？ 
+
+ 答 ：
+
+ 
+ 
+ 调整 Ceph 参数 ：
+
+ 
+ rbd cache = true 
+
+ rbd client io threads = 16 
+
+ 
+
+ 
+ Nova 层 ：启用 libvirt.images_type = rbd 
+
+ 
+ 硬件层 ：SSD 作为 Ceph OSD 日志盘（BlueStore）
+
+ 
+ 
+ 
+ 🌐 模块 3：网络（Networking）— 复杂度最高的模块
+
+ 📌 必备知识
+
+ 
+ SDN 架构 ：Neutron Plugin/Agent 模型、ML2 机制
+
+ 核心组件 ：OVS、Linux Bridge、DVR、L3 HA
+
+ Overlay 协议 ：VXLAN、GRE、Geneve
+
+ 性能加速 ：DPDK、SR-IOV、eBPF/XDP、SmartNIC
+
+ 
+ 💬 高频面试题
+
+ 
+ Q7：Neutron 的 DVR（Distributed Virtual Router）解决了什么问题？有何代价？ 
+
+ 答 ：
+
+ 
+ 
+ 解决 ：集中式 L3 Agent 的单点瓶颈和东西向流量绕行
+
+ 
+ 原理 ：在每个 compute node 上运行 L3 agent，本地路由
+
+ 
+ 代价 ：
+
+ 
+ 控制面复杂 ：floating IP 绑定需全网同步
+
+ 资源占用 ：每台主机消耗额外内存/CPU
+
+ 运维难度 ：故障排查需跨节点日志关联
+
+ 
+
+ 
+ 
+ 
+ Q8：如何用 eBPF 优化 Neutron 网络性能？ 
+
+ 答 ：
+
+ 
+ 替代 OVS ：用 XDP 实现高速 packet processing
+
+ 实现安全组 ：用 tc-eBPF 替代 iptables，减少 conntrack 开销
+
+ 案例 ：Cilium 已证明 eBPF 可提升 30% 网络吞吐
+
+ 挑战 ：Kernel 版本依赖（≥ 4.15）、调试工具链不成熟
+
+ 
+ 
+ 
+ Q9：VXLAN 和 Geneve 的区别？为什么公有云倾向 Geneve？ 
+
+ 答 ：
+
+ 特性 VXLAN Geneve Header 长度 固定 50B 可变（支持 TLV 扩展） Metadata 无 支持 16M 租户 + 自定义选项 标准化 IETF RFC 7348 IETF RFC 8926 优势 简单、兼容性好 灵活、面向未来 
+ 
+ 公有云选择 Geneve ：因需携带 VPC ID、安全策略等 metadata
+
+ 
+ 
+ 
+ 四、必考系统设计题（附解题模板）
+
+ 🎯 题型 1：设计一个高可用的虚拟机管理系统（对标 Nova）
+
+ 解题框架
+
+ graph LR
+ A [API Gateway] --> B [Scheduler] 
+ B --> C [Placement Service] 
+ C --> D [Conductor Cluster] 
+ D --> E [Compute Agent] 
+ E --> F [KVM/QEMU] 
+ G [Database] --> B & D
+ H [Message Queue] --> D & E
+ 
+ 关键设计点
+
+ 
+ 无状态 API ：水平扩展
+
+ Placement 服务 ：独立资源库存服务（类似 AWS Nitro）
+
+ Conductor 高可用 ：多实例 + 分片
+
+ Compute Agent 自愈 ：心跳检测 + 自动重建
+
+ 
+ 
+ 🎯 题型 2：设计一个支持百万级虚拟机的网络方案
+
+ 解题要点
+
+ 
+ 
+ 控制面 ：采用 分布式 SDN 控制器 （如 ONOS），非 Neutron Agent
+
+ 
+ 数据面 ：
+
+ 
+ 东西向流量： VXLAN over BGP EVPN （避免 STP）
+
+ 南北向流量： Anycast Gateway + ECMP
+
+ 
+
+ 
+ 性能 ：
+
+ 
+ 主机侧： OVS-DPDK 或 eBPF 
+
+ 网关侧： SmartNIC 卸载 
+
+ 
+
+ 
+ 
+ 五、突出你的 OpenStack 优势（差异化策略）
+
+ ✅ 面试话术模板
+
+ 
+ “我在 OpenStack 社区贡献了 [具体功能，如 Ironic 清理模式优化]，深刻理解 大规模物理机管理的痛点 。这让我在设计云平台时，会特别关注：
+
+ 
+ 硬件抽象层 的可扩展性（避免厂商锁定）
+
+ 固件/BIOS 自动化 （通过 Redfish）
+
+ 零信任安全启动 （UEFI Secure Boot 集成）
+
+ 
+ 这些经验可直接迁移到贵司的 [裸金属产品/边缘计算] 场景。”
+
+ 
+ 📊 数据化成果（务必准备！）
+
+ 
+ “优化 Nova 调度器后， 万节点集群调度延迟从 5s 降至 800ms ”
+
+ “重构 Cinder Ceph Driver， 小文件写 IOPS 提升 3 倍 ”
+
+ “设计 Neutron DVR 故障自愈方案， 网络中断时间减少 90% ”
+
+ 
+ 
+ 六、必须了解的行业趋势（体现前瞻性）
+
+ 领域 趋势 对 OpenStack 的启示 虚拟化 MicroVM（Firecracker） Nova 需支持轻量级 hypervisor 网络 eBPF / DPU 卸载 Neutron Agent 将被取代 存储 NVMe-oF / CXL Cinder 需支持新协议 架构 云边协同 Ironic + KubeEdge 融合 
+ 
+ 💬 面试金句 ：
+
+“OpenStack 的价值不在代码本身，而在于它验证了 IaaS 层的核心抽象 。今天的公有云，不过是把这些抽象用更高效的方式重新实现。”
+
+ 
+ 
+ 七、推荐学习资源（2026 最新）
+
+ 📚 书籍
+
+ 
+ 《 Cloud Native Infrastructure 》— Justin Garrison（必读）
+
+ 《 Systems Performance: Enterprise and the Cloud 》— Brendan Gregg
+
+ 
+ 🌐 文档
+
+ 
+ OpenStack Architecture Design Guide 
+
+ AWS Well-Architected Framework 
+
+ Cilium eBPF & XDP Reference Guide 
+
+ 
+ 🎥 视频
+
+ 
+ OpenInfra Summit 2025 技术演讲（YouTube）
+
+ KubeCon + CloudNativeCon 网络/存储专题
+
+ 
+ 
+ 八、总结：你的面试通关 checklist
+
+ 
+ 能清晰解释 OpenStack 组件与通用云概念的映射
+
+ 准备 3 个以上深度优化案例（带数据）
+
+ 掌握计算/存储/网络各 5 道高频题的标准答案
+
+ 能对比 OpenStack 与公有云（AWS/Azure）的设计差异
+
+ 了解 eBPF、DPU、MicroVM 等前沿技术
+
+ 准备 1-2 个系统设计题的完整方案
+
+ 
+ 
+ 💪 最后忠告 ：
+
+ 不要只说“我用过 OpenStack”，而要展示“我如何用 OpenStack 的经验解决下一代云的问题”。
+
+---
+
 ## 深圳尹硕科技有限公司 SRE运维实习生面经
 
 来源：牛客网 ｜ 类型：面经 ｜ 发布：2025-07-29 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/60b857032ad44fecbd564f7844982c19)
@@ -1693,70 +2141,6 @@ e. 专注分布式、大数据领域，通过参与大型项目，有实际场�
  三面完了之后一度以为自己要寄了，因为面试官问的唯一一个基础问题我也没有答好，好在boss人很好还给我讲了一下。
 
  hr面也比较顺利，hr评价很不错。面试完大概两周多一点收到了意向
-
----
-
-## 云计算方向秋招总结
-
-来源：牛客网 ｜ 类型：面经 ｜ 发布：2022-09-18 ｜ [原文链接](https://www.nowcoder.com/discuss/401038251895648256)
-
-9/22补档： 
-
- 阿里云：由于实习面过，有一个直达终面的机会，HR比较nice，问的也是职业发展，对云原生技术、社区的关注，总的来说面试官和HR都挺nice 蚂蚁：一面电话面30min，开场聊项目，围绕项目聊容器、K8s没有很生硬的八股和发问，所有问题都是结合项目问出来的（阿里系好像都这样） 
-
- 
-
- 9/27补档： 
-
- 阿里云：团队的技术人员电话了一下，聊了下组内的业务和后续流程的问题 Momenta：VP面，第一次接触这么高职级的面试官，果然大佬都很Nice！ 
-
- 
- 
-
- 秋招两个月以来一直在牛客上看大家的面经和经验帖子，非常感激各位牛友的无私分享，由于秋招一直不是很顺利，所以没有心情记录面经，只能靠回忆总结一下秋招以来的心得体会，主要还是面 向云计算、云原生方向，不过我的知识理解和写作笔力有限，有讲的不对的地方请大家不吝斧正，我也可以进一步学习了解一下 ，如果大家觉得感兴趣，也欢迎和我讨论。 
-
- 背景 
-
- 
-
- 由于我一直在做云计算（主要是云原生）方向，所以主要的技术栈是kubernetes、容器、golang为主，附带os、虚拟化、安全容器的少量知识。一开始觉得容器编排的发展方向不错，计划以后扎根容器编排这个比较有前景领域，做Kubernetes的深度开发，但是在实际的秋招过程中发现以前太理想化了，今年行情大环境不好，基础架构部门不属于直接盈利的组，HC情况非常不乐观，不过云原生方向的开发人员还是有很多可以去的方向。 
-
- 哪些行业、岗位适合云原生开发的同学？ 
-
- 在实际的面试时和各个部门主管、实验室师兄聊的过程，发现做云的同学在很多公司都有相应的部门可以去 
-
- 最直观、最匹配的 
-
- 各个互联网大厂的基础架构、基础平台、云原生部门：如头部大厂的阿里云云原生、字节基架paas团队，美团的基础平台等，区别无非是有的主要是面向内部的业务，不过这类部门今年的HC普遍不乐观（不然我也想去.jpg）。 
-
- 传统云计算 
-
- 最近在面试过程中越来越感觉到，Kubernetes只是云计算的一个容器编排的工具，虽然容器市场的前景还算不错，但是很多云厂商还要传统的虚拟机、边缘计算、CDN业务支撑，这些业务今年的HC明显会更多，实际的场景也梗丰富。从未来的职业发展来看，个人觉得去这些部门也很好：一方面从技术上，linux容器可以考虑成进程的虚拟化，但是在安全性、网络性能等方面有很多优化的空间，所以不论是做安全容器、还是内存、IO的优化，以后有很多需要从虚拟机的优化技术获取idea，如SRIOV、OVS网络等；从业务方面来看，以Kubernetes为主的容器编排拓展性是很好，但是它毕竟只是一个开源框架，但是更多的还是要考虑业务本身做什么和自己的职业规划，需要面向具体业务定制化。
- 
-
- 自动驾驶——计算任务调度 
-
- 自动驾驶公司面试过蔚来自动驾驶pnc和momenta的基础架构，由于这些公司都是自动驾驶方向，他们更多的需要点在于：需要海量数据来进行计算、仿真、控制的诸多领域，要完成车端到云的双向数据链路，所以在业务上以数据驱动为指导。具体到 云原生技术，前述的计算任务可能会用容器承载（不一定是spark on k8s、flink on k8s那种意义的大数据平台云化），他们需要容器编排框架来做计算任务的分配，可以理解为自动驾驶产品+云原生技术。 
-
- 量化、AI公司——GPU算力平台 
-
- 这部分比较直观，量化公司如幻方、九坤，还有旷视、商汤这些公司需要大量的GPU资源，他们搭建的云平台主要用来跑深度学习模型，这一层需要任务调度、资源分配、甚至可能需要GPU虚拟化（这个比较难搞），也会需要云原生技术栈的开发人员。不过目前我没有面试这类公司，后续如果有面试之后再补充吧。
- 
-
- 
- 
-
- 面试分享 
-
- 云原生方向的面试、个人理解包括几个部分： 
-
- CS基础：OS、网络 golang：runtime层面的 gc、调度、对内存管理等；常用的interface、mutex、闭包、channel等的底层实现 容器\运行时：cgroup，linux namespace， UnionFS（经典三件套）， LXC，runc，安全容器(runv、gvisor、kata) Kubernetes：各个组件底层 （最好过一下源码的主要逻辑） ，主要是 scheduler的流程、打分算法；kubelet会结合CRI问；kube-proxy会结合CNI问；controller会结合client-go问，最好有client-go使用经验，需要看一下源码 了解CNCF社区动向：kubevela、volcano、kubecruise、istio、p rometheus 之类的可以了解下设计思想积累业内的最优实践 各个公司面试官风格&遇到的有趣问题： 
-
- 蔚来：偏基础，一面聊了linux系统引导、实模式/保护模式切换、中断向量表/描述符表的（面试官以前搞嵌入式的:) ），后续的面试 偏向计算任务场景设计（K8s+计算框架 设计） Momenta： 偏向计算任务场景设计（K8s+计算框架设计），CS 基础知识、容器技术、Kubernetes都问的也很深，很高质量的面试 美团云原生：中规中矩的云原生面试 华为云云原生：手撕相对其他几家难一点，云原生的一些基础知识 字节大数据：方向不匹配，问的比较基础，问了一些operater开发知识 字节paas： Kubernetes问的比较深，会聊到社区动态和实践（相谈甚欢然后感谢信了） 字节边缘云：CS问的基础很深，会深入到了非常底层的现代Linux实现，面试官很强，知识面很广 百度ACG云主机：做虚机这一层，问CS基础比较多，Kubernetes的CNI问的比较深 联想：也是做边缘计算的，面试比较简单，每场30min左右 9/22补档： 
-
- 阿里云：由于实习面过，有一个直达终面的机会，HR比较nice，问的也是职业发展，对云原生技术、社区的关注，总的来说面试官和HR都挺nice 蚂蚁：一面电话面30min，开场聊项目，围绕项目聊容器、K8s没有很生硬的八股和发问，所有问题都是结合项目问出来的（阿里系好像都这样） 
-
- 后续有机会再补充一下细节吧:)
 
 ---
 
