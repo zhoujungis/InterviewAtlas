@@ -1,6 +1,6 @@
 # 快手 · 算法/AI
 
-> 共 **85** 条 ｜ [返回总目录](../../README.md)
+> 共 **86** 条 ｜ [返回总目录](../../README.md)
 
 ---
 
@@ -5037,6 +5037,698 @@ HR面
 来源：牛客网 ｜ 类型：面经 ｜ 发布：2019-08-20 ｜ [原文链接](https://www.nowcoder.com/discuss/353155257586884608)
 
 有没有人面过快手的音乐算法工程师，可以来说一下面试经验吗？跪求 😍
+
+---
+
+## 【史上最全面经】算法，机器学习，大数据
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2018-06-13 ｜ [原文链接](https://www.nowcoder.com/discuss/353154393686089728)
+
+【史上最全面经】各岗位汇总目录（技术篇）： https://www.nowcoder.com/discuss/84023 
+ 
+ 算法岗 
+
+ 菜鸟网络实习 
+
+ https://www.nowcoder.com/discuss/76939?type=2&order=3&pos=15&page=1 
+
+ 快手2018春季校园招聘笔试试卷--算法A试卷编程题题解 
+
+ https://www.nowcoder.com/discuss/76433?type=2&order=3&pos=70&page=0 
+
+ 热乎乎的华为面经武汉20日早上---面经分享内容应该属于算法类 
+
+ face++旷视面经 
+
+ https://www.nowcoder.com/discuss/76125?type=2&order=3&pos=117&page=1 
+
+ 携程大数据分析一面挂------这个还是很需要算法的 
+
+ https://www.nowcoder.com/discuss/76057?type=2&order=3&pos=131&page=1 
+
+ Face++算法实习面试经过 
+
+ https://www.nowcoder.com/discuss/76016?type=2&order=3&pos=139&page=1 
+
+ 阿里新零售算法一面二面面经明天三面攒人品 
+
+ https://www.nowcoder.com/discuss/76003?type=2&order=3&pos=140&page=1 
+
+ 拼多多算法面经 
+
+ https://www.nowcoder.com/discuss/75998?type=2&order=3&pos=142&page=1 
+
+ 网易互娱数据挖掘一面面经-----这个应该属于算法岗吧 
+
+ https://www.nowcoder.com/discuss/75992?type=2&order=3&pos=144&page=1 
+
+ 微盟算法工程师岗 
+
+ https://www.nowcoder.com/discuss/75958?type=2&order=3&pos=147&page=0 
+
+ 华为南研所计算机视觉岗 
+
+ https://www.nowcoder.com/discuss/75904?type=2&order=3&pos=156&page=1 
+
+ Face++算法岗一面挂经 
+
+ https://www.nowcoder.com/discuss/75901?type=2&order=3&pos=157&page=1 
+
+ 西安应用研究面经，写出来攒人品 
+
+ https://www.nowcoder.com/discuss/75820?type=2&order=3&pos=161&page=1 
+
+ 美团点评机器学习/数据挖掘工程师 面经 
+
+ https://www.nowcoder.com/discuss/75787?type=2&order=3&pos=164&page=1 
+
+ 一道阿里机器学习二面题 
+
+ https://www.nowcoder.com/discuss/75715?type=2&order=3&pos=173&page=1 
+
+ 北京腾讯二面挂的语无伦次-----机器学习 
+
+ https://www.nowcoder.com/discuss/75650?type=2&order=3&pos=177&page=1 
+
+ 华为春招实习记录 
+
+ https://www.nowcoder.com/discuss/75613?type=2&order=3&pos=183&page=1 
+
+ 阿里巴巴算法实习面经（四轮技术面） 
+
+ https://www.nowcoder.com/discuss/75581?type=2&order=3&pos=186&page=1 
+
+ 阿里算法-图像图形一面面经 
+
+ https://www.nowcoder.com/discuss/75519?type=2&order=3&pos=192&page=1 
+
+ 华为面试总结：机器学习岗 
+
+ https://www.nowcoder.com/discuss/75485?type=2&order=3&pos=198&page=1 
+
+ 众人鄙视的华为实习一面挂 
+
+ https://www.nowcoder.com/discuss/75362?type=2&order=3&pos=215&page=2 
+
+ 阿里机器学习七面面经 
+
+ https://www.nowcoder.com/discuss/75360?type=2&order=3&pos=216&page=2 
+
+ 说说春招实习的京东面试，算法岗 
+
+ https://www.nowcoder.com/discuss/75301?type=2&order=3&pos=225&page=0 
+
+ 腾讯北京应用研究一面 
+
+ https://www.nowcoder.com/discuss/75266?type=2&order=3&pos=234&page=1 
+
+ 腾讯应用研究岗一面 
+
+ https://www.nowcoder.com/discuss/75239?type=2&order=3&pos=236&page=1 
+
+ 腾讯应用研究实习面经 
+
+ https://www.nowcoder.com/discuss/75338?type=2&order=3&pos=218&page=1 
+
+ 机器学习算法面经（腾讯阿里网易） 
+
+ https://www.nowcoder.com/discuss/75166?type=2&order=3&pos=250&page=1 
+
+ 微众数据算法笔试面经 
+
+ https://www.nowcoder.com/discuss/75143?type=2&order=3&pos=253&page=1 
+
+ 2018春招科大讯飞，华为，神策数据，今日头条面经 
+
+ https://www.nowcoder.com/discuss/75136?type=2&order=3&pos=254&page=1 
+
+ 微众银行风险模型实习生笔试 
+
+ https://www.nowcoder.com/discuss/75108?type=2&order=3&pos=259&page=1 
+
+ 网易算法一面挂 
+
+ https://www.nowcoder.com/discuss/75027?type=2&order=3&pos=269&page=1 
+
+ 腾讯机器学习岗啊呀呀我的处女面 
+
+ https://www.nowcoder.com/discuss/75000?type=2&order=3&pos=280&page=1 
+
+ 新鲜出炉的腾讯应用研究-机器学习面筋 
+
+ https://www.nowcoder.com/discuss/74984?type=2&order=3&pos=281&page=1 
+
+ 实习春招-腾讯/阿里/华为-面经【持续更新】 
+
+ https://www.nowcoder.com/discuss/74954?type=2&order=3&pos=287&page=1 
+
+ 百度cv实习算法工程师面经 
+
+ https://www.nowcoder.com/discuss/74885?type=2&order=3&pos=297&page=1 
+
+ 挣扎的春招路上（正能量与负能量的矛盾结晶体） 
+
+ https://www.nowcoder.com/discuss/74852?type=2&order=3&pos=307&page=1 
+
+ 携程2018春招机器学习笔试编程题 
+
+ https://www.nowcoder.com/discuss/74760?type=2&order=3&pos=324&page=0 
+
+ 京东春招实习，算法工程师迟到面经 
+
+ https://www.nowcoder.com/discuss/74759?type=2&order=3&pos=325&page=1 
+
+ 腾讯应用研究一面武汉 
+
+ https://www.nowcoder.com/discuss/74725?type=2&order=3&pos=329&page=1 
+
+ 腾讯“三面”，凉凉。。。。 
+
+ https://www.nowcoder.com/discuss/74596?type=2&order=3&pos=365&page=1 
+
+ 渣硕算法岗实习已经不想面了，总结下 
+
+ https://www.nowcoder.com/discuss/74506?type=2&order=3&pos=370&page=1 
+
+ 头条算法工程师实习4.14二面凉凉 
+
+ https://www.nowcoder.com/discuss/74484?type=2&order=3&pos=372&page=1 
+
+ 4.14头条大数据岗 
+
+ https://www.nowcoder.com/discuss/74470?type=2&order=3&pos=375&page=1 
+
+ 网易-实习生面试（杭州） 
+
+ https://www.nowcoder.com/discuss/74460?type=2&order=3&pos=376&page=1 
+
+ 网易游戏数据挖掘超简略编程题笔经 
+
+ https://www.nowcoder.com/discuss/74343?type=2&order=3&pos=391&page=1 
+
+ 腾讯新闻算法实习面经 
+
+ https://www.nowcoder.com/discuss/74301?type=2&order=3&pos=396&page=1 
+
+ 阿里内推算法-图形图像方向，三面结束，总结面经祭奠一下 
+
+ https://www.nowcoder.com/discuss/74234?type=2&order=3&pos=403&page=1 
+
+ 腾讯算法hr面经 
+
+ https://www.nowcoder.com/discuss/74214?type=2&order=3&pos=406&page=1 
+
+ 网易互联网人工智能事业部计算机视觉岗面试总结 
+
+ https://www.nowcoder.com/discuss/74187?type=2&order=3&pos=408&page=1 
+
+ 2018春招实习面经系列：1网易互娱人工智能工程师语音方向 
+
+ https://www.nowcoder.com/discuss/74117?type=2&order=3&pos=419&page=1 
+
+ 4.13京东数据研发一面 
+
+ https://www.nowcoder.com/discuss/74056?type=2&order=3&pos=425&page=1 
+
+ 商汤今天的电面，里面没有用信息 
+
+ https://www.nowcoder.com/discuss/74034?type=2&order=3&pos=429&page=1 
+
+ 网易游戏伏羲实验室人工智能研究员面经(两轮技术+一轮hr) 
+
+ https://www.nowcoder.com/discuss/74033?type=2&order=3&pos=430&page=1 
+
+ 美图秀秀2018春招笔试-算法方向 
+
+ https://www.nowcoder.com/discuss/73893?type=2&order=3&pos=438&page=1 
+
+ 腾讯线路面试聊天20分钟，一面挂 
+
+ https://www.nowcoder.com/discuss/73887?type=2&order=3&pos=439&page=1 
+
+ 腾讯应用研究-机器学习一面跪，给大家参考一下问题 
+
+ https://www.nowcoder.com/discuss/73806?type=2&order=3&pos=446&page=2 
+
+ 美团点评2019届机器学习/数据挖掘算法实习生一面 
+
+ https://www.nowcoder.com/discuss/73783?type=2&order=3&pos=449&page=1 
+
+ 依图算法实习面经 
+
+ https://www.nowcoder.com/discuss/73739?type=2&order=3&pos=458&page=1 
+
+ 阿里机器学习实习岗，两面技术面之后流程到了人力部门 
+
+ https://www.nowcoder.com/discuss/73612?type=2&order=3&pos=466&page=1 
+
+ 网易2018实习面经，数据研发岗 
+
+ https://www.nowcoder.com/discuss/73600?type=2&order=3&pos=469&page=1 
+
+ 腾讯一面面经分享~攒好运 
+
+ https://www.nowcoder.com/discuss/73582?type=2&order=3&pos=470&page=1 
+
+ 携程2018春招-大数据分析师在线笔试题-最长路径问题 
+
+ https://www.nowcoder.com/discuss/73525?type=2&order=3&pos=475&page=1 
+
+ 腾讯滴滴阿里三星实习面经 
+
+ https://www.nowcoder.com/discuss/73306?type=2&order=3&pos=488&page=2 
+
+ 蚂蚁金服社招三面通过客服说目前状态是待确认面试结果 
+
+ https://www.nowcoder.com/discuss/72994?type=2&order=3&pos=507&page=1 
+
+ 华为面经大概是收到offer了吧 
+
+ https://www.nowcoder.com/discuss/72870?type=2&order=3&pos=513&page=1 
+
+ 阿里算法岗面试总结 
+
+ https://www.nowcoder.com/discuss/72787?type=2&order=3&pos=522&page=1 
+
+ 网易云春招补招二面 
+
+ https://www.nowcoder.com/discuss/72582?type=2&order=3&pos=536&page=1 
+
+ 腾讯开发岗—数据分析师实习 
+
+ https://www.nowcoder.com/discuss/72300?type=2&order=3&pos=548&page=1 
+
+ 小米科技面试全过程 
+
+ https://www.nowcoder.com/discuss/72155?type=2&order=3&pos=558&page=1 
+
+ 阿里云一面 
+
+ https://www.nowcoder.com/discuss/72145?type=2&order=3&pos=562&page=1 
+
+ 算法渣第二部-阿里|滴滴|小米|搜狗（你知道什么是绝望么） 
+
+ https://www.nowcoder.com/discuss/72113?type=2&order=3&pos=570&page=1 
+
+ 今日头条AI Lab计算机视觉 实习 远程一面 挂 
+
+ https://www.nowcoder.com/discuss/72025?type=2&order=3&pos=574&page=1 
+
+ 阿里菜鸟网络现场二面+HR面试 
+
+ https://www.nowcoder.com/discuss/71927?type=2&order=3&pos=585&page=1 
+
+ 2019届实习机器学习岗经验贴：腾讯，阿里，商汤 
+
+ https://www.nowcoder.com/discuss/71919?type=2&order=3&pos=586&page=1 
+
+ 阿里云内推2019实习生一二三四HR面经+OFFER已发 
+
+ https://www.nowcoder.com/discuss/71875?type=2&order=3&pos=590&page=1 
+
+ 蚂蚁金服一面 
+
+ https://www.nowcoder.com/discuss/71803?type=2&order=3&pos=594&page=1 
+
+ 阿里算法一面 
+
+ https://www.nowcoder.com/discuss/71759?type=2&order=3&pos=600&page=1 
+
+ 今日头条一面跪 
+
+ https://www.nowcoder.com/discuss/71724?type=2&order=3&pos=607&page=1 
+
+ 华为云计算开发工程师一面二面 
+
+ https://www.nowcoder.com/discuss/71638?type=2&order=3&pos=609&page=1 
+
+ 今日头条算法实习生2轮面经 
+
+ https://www.nowcoder.com/discuss/71610?type=2&order=3&pos=611&page=1 
+
+ 昨天头条算法面经 
+
+ https://www.nowcoder.com/discuss/71505?type=2&order=3&pos=619&page=1 
+
+ 头条面试，一道算法题挂了，虽然做出来了ORZ 
+
+ https://www.nowcoder.com/discuss/71493?type=2&order=3&pos=621&page=1 
+
+ 机器学习/深度学习 问题总结及解答 
+
+ https://www.nowcoder.com/discuss/71482?type=2&order=3&pos=623&page=2 
+
+ 蚂蚁金服机器学习面经 
+
+ https://www.nowcoder.com/discuss/71480?type=2&order=3&pos=624&page=1 
+
+ 18春招算法面经 
+
+ https://www.nowcoder.com/discuss/71252?type=2&order=3&pos=647&page=1 
+
+ 美团点评数据挖掘和算法面经 
+
+ https://www.nowcoder.com/discuss/71109?type=2&order=3&pos=662&page=1 
+
+ 原谅我这一生放荡不羁爱自由--求职落幕，重新开始 
+
+ https://www.nowcoder.com/discuss/71001?type=2&order=3&pos=674&page=1 
+
+ 新鲜出炉的头条&滴滴&微信算法面经 
+
+ https://www.nowcoder.com/discuss/70998?type=2&order=3&pos=675&page=1 
+
+ 等了一周的微信三面 
+
+ https://www.nowcoder.com/discuss/70988?type=2&order=3&pos=678&page=1 
+
+ 平安科技面试（及格） 
+
+ https://www.nowcoder.com/discuss/70955?type=2&order=3&pos=684&page=1 
+
+ 阿里的电话面试（挂了） 
+
+ https://www.nowcoder.com/discuss/70941?type=2&order=3&pos=687&page=1 
+
+ 2018.03.27网易大数据研发实习生笔试题目 
+
+ https://www.nowcoder.com/discuss/70809?type=2&order=3&pos=705&page=1 
+
+ 网易2018实习招聘计算机视觉岗笔试编程题 
+
+ https://www.nowcoder.com/discuss/70777?type=2&order=3&pos=709&page=1 
+
+ 五面拿下腾讯社交广告算法sp 
+
+ https://www.nowcoder.com/discuss/70142?type=2&order=3&pos=789&page=1 
+
+ 2017秋招算法岗位一点点小面经 
+
+ https://www.nowcoder.com/discuss/70012?type=2&order=3&pos=803&page=1 
+
+ 阿里菜鸟机器学习算法一面面经 
+
+ https://www.nowcoder.com/discuss/70004?type=2&order=3&pos=804&page=1 
+
+ 阿里算法二面新鲜热辣 
+
+ https://www.nowcoder.com/discuss/69823?type=2&order=3&pos=817&page=1 
+
+ 滴滴一二三面经 
+
+ https://www.nowcoder.com/discuss/69813?type=2&order=3&pos=818&page=1 
+
+ 网易游戏（互娱）数据挖掘实习生笔试题 
+
+ https://www.nowcoder.com/discuss/69803?type=2&order=3&pos=820&page=1 
+
+ 拼多多第四题编程题解 
+
+ https://www.nowcoder.com/discuss/69650?type=2&order=3&pos=838&page=1 
+
+ 阿里一轮游 
+
+ https://www.nowcoder.com/discuss/69649?type=2&order=3&pos=839&page=1 
+
+ 滚烫的阿里机器学习算法实习岗面经 
+
+ https://www.nowcoder.com/discuss/69401?type=2&order=3&pos=868&page=1 
+
+ 微信部门面试 
+
+ https://www.nowcoder.com/discuss/69036?type=2&order=3&pos=900&page=1 
+
+ 腾讯暑期实习生面经 
+
+ https://www.nowcoder.com/discuss/68953?type=2&order=3&pos=915&page=2 
+
+ CVTE算法二面 
+
+ https://www.nowcoder.com/discuss/68832?type=2&order=3&pos=934&page=1 
+
+ 算法渣说一下自己碰到的算法面试 
+
+ https://www.nowcoder.com/discuss/68828?type=2&order=3&pos=936&page=2 
+
+ 阿里菜鸟，内推电面第一次 
+
+ https://www.nowcoder.com/discuss/68745?type=2&order=3&pos=944&page=1 
+
+ 算法实习面试经验分享 
+
+ https://www.nowcoder.com/discuss/68431?type=2&order=3&pos=965&page=1 
+
+ 腾讯深圳总部一面_AI方向或者后台开发 
+
+ https://www.nowcoder.com/discuss/68222?type=2&order=3&pos=981&page=1 
+
+ 阿里机器学习一面面经 
+
+ https://www.nowcoder.com/discuss/68217?type=2&order=3&pos=983&page=1 
+
+ 迟来的面经，回馈牛客 
+
+ https://www.nowcoder.com/discuss/67952?type=2&order=3&pos=995&page=1 
+
+ 阿里机器学习面试（高德地图） 
+
+ https://www.nowcoder.com/discuss/77119?type=2&order=3&pos=66&page=1 
+
+ 平安科技（实习）面经 --- 数据挖掘 
+
+ https://www.nowcoder.com/discuss/77325?type=2&order=3&pos=246&page=1 
+
+ 华为算法实习面试 
+
+ https://www.nowcoder.com/discuss/77490?type=2&order=3&pos=228&page=1 
+
+ 360 校招实习面经 
+
+ https://www.nowcoder.com/discuss/77677?type=2&order=3&pos=214&page=1 
+
+ 春招找实习经历回馈 
+
+ https://www.nowcoder.com/discuss/77702?type=2&order=3&pos=211&page=1 
+
+ 牛客史上最水算法面经 
+
+ https://www.nowcoder.com/discuss/77758?type=2&order=3&pos=209&page=1 
+
+ 双非沫硕春季找算法实习经历（附心得体会及大量面筋 ~ ） 
+
+ https://www.nowcoder.com/discuss/77795?type=2&order=3&pos=206&page=1 
+
+ 算法渣硕面经（阿里、腾讯、美团等），攒人品 
+
+ https://www.nowcoder.com/discuss/77924?type=2&order=3&pos=195&page=1 
+
+ 找实习真的累，跟风分享波面经吧 ~ 
+
+ https://www.nowcoder.com/discuss/77936?type=2&order=3&pos=193&page=1 
+
+ 旷视 (Face++) 面经 
+
+ https://www.nowcoder.com/discuss/77972?type=2&order=3&pos=189&page=1 
+
+ 美团北京技术岗的一点经验（已拿 offer ） 
+
+ https://www.nowcoder.com/discuss/78115?type=2&order=3&pos=181&page=1 
+
+ 学渣的艰辛求职历程，记录一下（刚拿上海依图 offer ） 
+
+ https://www.nowcoder.com/discuss/78195?type=2&order=3&pos=175&page=1 
+
+ 春招即将结束，总结一下 
+
+ https://www.nowcoder.com/discuss/78203?type=2&order=3&pos=174&page=1 
+
+ 携程实习 2018 年 4 月 27 日，成都站最后几个小时 
+
+ https://www.nowcoder.com/discuss/78238?type=2&order=3&pos=170&page=1 
+
+ 网易互娱 数据挖掘研究员 面经 (offer) 
+
+ https://www.nowcoder.com/discuss/78275?type=2&order=3&pos=167&page=1 
+
+ 阿里算法工程师面试经历 2018/4 
+
+ https://www.nowcoder.com/discuss/78289?type=2&order=3&pos=166&page=1 
+
+ 春招总结 
+
+ https://www.nowcoder.com/discuss/78539?type=2&order=3&pos=144&page=1 
+
+ 面试经验分享（阿里巴巴、腾讯、网易游戏、美团、 360 ） 
+
+ https://www.nowcoder.com/discuss/78666?type=2&order=3&pos=137&page=1 
+
+ 微软阿里实习面经（ offer ） 
+
+ https://www.nowcoder.com/discuss/78885?type=2&order=3&pos=125&page=1 
+
+ 美团点评机器学习面经 
+
+ https://www.nowcoder.com/discuss/79207?type=2&order=3&pos=123&page=1 
+
+ 一个菜鸡算法的实习面经 ( 蚂蚁 美团 七牛云 爱奇艺 深信服 ) 
+
+ https://www.nowcoder.com/discuss/79327?type=2&order=3&pos=114&page=1 
+
+ 我的实习春招小结 
+
+ https://www.nowcoder.com/discuss/79345?type=2&order=3&pos=112&page=1 
+
+ 阿里 offer ，终于等到了 offer call ，内附面经 
+
+ https://www.nowcoder.com/discuss/79365?type=2&order=3&pos=111&page=2 
+
+ 腾讯机器学习面经 
+
+ https://www.nowcoder.com/discuss/79407?type=2&order=3&pos=108&page=1 
+
+ 双非渣硕 2018 秋招春招面经，请各位大佬开喷，反正我不会回复 
+
+ https://www.nowcoder.com/discuss/79529?type=2&order=3&pos=95&page=1 
+
+ 毕业求职总结 
+
+ https://www.nowcoder.com/discuss/79570?type=2&order=3&pos=94&page=1 
+
+ 小弱鸡的春招算法实习面经 
+
+ https://www.nowcoder.com/discuss/79584?type=2&order=3&pos=92&page=1 
+
+ 总结一下春招（附面经） 
+
+ https://www.nowcoder.com/discuss/79729?type=2&order=3&pos=83&page=1 
+
+ 网易游戏大数据研发面经 
+
+ https://www.nowcoder.com/discuss/79822?type=2&order=3&pos=78&page=1 
+
+ 无比曲折的阿里机器学习实习面试经历，附面经 
+
+ https://www.nowcoder.com/discuss/80033?type=2&order=3&pos=58&page=1 
+
+ 2018 年春招面试实战记录 - 大数据开发相关岗位 
+
+ https://www.nowcoder.com/discuss/80045?type=2&order=3&pos=56&page=1 
+
+ 网易游戏二面 
+
+ https://www.nowcoder.com/discuss/80241?type=2&order=3&pos=37&page=1 
+
+ 春招实***结，算法岗 
+
+ https://www.nowcoder.com/discuss/80357?type=2&order=3&pos=29&page=1 
+
+ 58 算法岗远程面试 二面 or 三面失败面经 
+
+ https://www.nowcoder.com/discuss/80547?type=2&order=3&pos=17&page=1 
+
+ 携程金融北京部的算法岗一面面经 
+
+ https://www.nowcoder.com/discuss/80550?type=2&order=3&pos=15&page=1 
+
+ 携程实习 - 大数据分析 (BI) 一面 
+
+ https://www.nowcoder.com/discuss/80784?type=2&order=3&pos=60&page=1 
+
+ 51 信用卡实习 - 大数据开发面经 
+
+ https://www.nowcoder.com/discuss/80785?type=2&order=3&pos=59&page=1 
+
+ 小米 AI 实验室面经 
+
+ https://www.nowcoder.com/discuss/80801?type=2&order=3&pos=57&page=0 
+
+ Momenta 算法实习面经 
+
+ https://www.nowcoder.com/discuss/80837?type=2&order=3&pos=54&page=1 
+
+ 【头条 AI lab& 百度】转专业美国渣硕的机器学习面经 
+
+ https://www.nowcoder.com/discuss/80846?type=2&order=3&pos=52&page=1 
+
+ 头条一级部门 Data 如何？收到推荐算法 offer ，面经如下 
+
+ https://www.nowcoder.com/discuss/80875?type=2&order=3&pos=47&page=1 
+
+ 星环科技春招实习面经 
+
+ https://www.nowcoder.com/discuss/81079?type=2&order=3&pos=36&page=1 
+
+ 谷歌，微软，阿里，美团实习生面经 
+
+ https://www.nowcoder.com/discuss/81353?type=2&order=3&pos=17&page=1 
+
+ cv 岗 实习记录贴 感谢牛客 
+
+ https://www.nowcoder.com/discuss/81663?type=2&order=3&pos=66&page=1 
+
+ 头条一面 
+
+ https://www.nowcoder.com/discuss/81871?type=2&order=3&pos=53&page=1 
+
+ 拼多多 算法岗位 三面面经 
+
+ https://www.nowcoder.com/discuss/81880?type=2&order=3&pos=52&page=1 
+
+ 2018 春招实习汇总（ 7 个 offer ） 
+
+ https://www.nowcoder.com/discuss/82049?type=2&order=3&pos=36&page=2 
+
+ 春招结束，来年再战 BAT 。 
+
+ https://www.nowcoder.com/discuss/82129?type=2&order=3&pos=33&page=1 
+
+ 无计可施，玄学一波 ~ 附阿里算法面经 
+
+ https://www.nowcoder.com/discuss/82136?type=2&order=3&pos=32&page=1 
+
+ 18 年 5 月 25 日滴滴新锐实习（终面）平台技术部门（核心） 
+
+ https://www.nowcoder.com/discuss/82447?type=2&order=3&pos=130&page=1 
+
+ 今日头条 3 轮技术面试 
+
+ https://www.nowcoder.com/discuss/82477?type=2&order=3&pos=128&page=1 
+
+ 面经 --Naturali 算法实习生 
+
+ https://www.nowcoder.com/discuss/82799?type=2&order=3&pos=57&page=0 
+
+ 记录第一次互联网面经 Momenta 
+
+ https://www.nowcoder.com/discuss/83155?type=2&order=3&pos=56&page=1 
+
+ 2018 年 5 月份找实习经历（计算机视觉与深度学习岗） 
+
+ https://www.nowcoder.com/discuss/83377?type=2&order=3&pos=26&page=1 
+
+ 阿里算法工程师面经 
+
+ https://www.nowcoder.com/discuss/83485?type=2&order=3&pos=12&page=1 
+
+ 阿里三面面经-----------内容多为机器学习内容nlp 
+
+ https://www.nowcoder.com/discuss/76388?type=2&order=3&pos=83&page=1 
+
+ 攒一个人品：百度ML/DL方向面经 
+
+ https://www.nowcoder.com/discuss/76093?type=2&order=3&pos=128&page=1 
+
+ 美团点评4.20笔试，机器学习/数据挖掘职位 编程第二题 
+
+ https://www.nowcoder.com/discuss/76444?type=2&order=3&pos=67&page=1 
+
+ 腾讯应用开发佛系一面 
+
+ https://www.nowcoder.com/discuss/75295?type=2&order=3&pos=228&page=1 
+
+ 分享一点女渣硕的求职经验 ----汇总类 
+
+ https://www.nowcoder.com/discuss/71016?type=2&order=3&pos=672&page=1
 
 ---
 
