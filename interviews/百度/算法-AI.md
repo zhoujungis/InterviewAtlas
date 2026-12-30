@@ -1,6 +1,27 @@
 # 百度 · 算法/AI
 
-> 共 **146** 条 ｜ [返回总目录](../../README.md)
+> 共 **147** 条 ｜ [返回总目录](../../README.md)
+
+---
+
+## 百度 AI Infra 一面面经
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2026-12-29 ｜ [原文链接](https://www.nowcoder.com/feed/main/detail/39d2fcb1004a4b2dabda4c82f79b8893)
+
+1. PCP 的基本原理是什么？
+2. PCP 按什么维度切分 Q、K、V？
+3. 哪类模型更适合使用 PCP？
+4. PCP 主要解决长上下文问题，还是提升计算速度？
+5. 不开启 PCP，模型能否处理 256K 长序列？
+6. GQA 模型处理 256K 输入时，是否适合开启 PCP？
+7. 100K 输入中前 50K 命中 Prefix Cache，剩余 50K 如何切分？
+8. Prefix Cache 命中时，是否还需要两次 AllGather？
+9. 长序列下 AllGather 通信量较大，如何优化？
+10. Ring Attention 如何实现通信与计算重叠？
+11. PCP Size 如何影响 Ring Attention 性能？
+12. 是否修改过底层 Ascend Attention 算子？
+13. Pipeline 优化具体指什么？
+ #百度算法工程师面经# #互联网大厂# #发面经攒人品# #算法岗面试#
 
 ---
 
