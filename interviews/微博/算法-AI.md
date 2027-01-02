@@ -1,6 +1,6 @@
 # 微博 · 算法/AI
 
-> 共 **18** 条 ｜ [返回总目录](../../README.md)
+> 共 **20** 条 ｜ [返回总目录](../../README.md)
 
 ---
 
@@ -1164,6 +1164,354 @@
  然后，然后没了。。工作人员去确认，然后没了。。。让可以先回去了。 
 
  有人三面技术，然后HR的吗？
+
+---
+
+## 留学生春招面经汇总（包括港澳台）
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2018-07-02 ｜ [原文链接](https://www.nowcoder.com/discuss/353154400388587520)
+
+留学生的春招已经完全结束，大家也分享了很多自己的优秀的面经，牛妹把这些面经汇总在了一起，也能更方便的帮助到留学生~~
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 
+ 美国/美洲 
+ 
+
+ 
+ 
+ 美国留学生今日头条后台开发面经 https://www.nowcoder.com/discuss/80638 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 美国留学生PPD java后台面经 https://www.nowcoder.com/discuss/81059 
+ 
+
+ 
+ 【美国留学生春招面经】移动端：头条三面+依图一面+腾讯一面 https://www.nowcoder.com/discuss/71442 
+ 
+
+ 
+ 
+ 美国非计算机科班渣硕春招总结 https://www.nowcoder.com/discuss/81116 
+ 
+
+ 美国留学生实习生今日头条前端面经 https://www.nowcoder.com/discuss/81293 
+
+ 
+
+ 
+ 美国留学生微软（软件），今日头条（后端开发） https://www.nowcoder.com/discuss/81396 
+
+ 加拿大阿里算法工程师 https://www.nowcoder.com/discuss/78289 
+
+ 
+ 美国渣硕中的渣渣的面经（算法，软件，后端） https://www.nowcoder.com/discuss/81669 
+ 
+
+ 
+ https://www.nowcoder.com/discuss/81665 
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 美国留学生实习生面经 https://www.nowcoder.com/discuss/81839 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 美国留学生暑期实习面经： https://www.nowcoder.com/discuss/82296 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 欢迎采纳 我的北美第一个offer： https://www.nowcoder.com/discuss/83559 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 美国留学生~ https://www.nowcoder.com/discuss/83691?type=0&order=0&pos=6&page=0 
+ 
+
+ 
+
+ 
+
+ 
+
+ 加拿大电子计算机工程硕士留学生找实习过程的经验总结 https://www.nowcoder.com/discuss/84481?type=0&order=0&pos=6&page=1 
+
+ 
+
+ 
+ 加拿大留学生面经 https://www.nowcoder.com/discuss/84481?toCommentId=1450001 
+
+ 
+
+ 
+ 美国渣硕找暑期实习 https://www.nowcoder.com/discuss/84917 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 英国 
+ 
+
+ 
+
+ 
+ 【英国渣硕】Java后端面经：华为、链家、趋势科技、微策略 https://www.nowcoder.com/discuss/81081?type=11&order=0&pos=8&page=0 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 英国留学生一年水硕算法、数据挖掘岗面经 https://www.nowcoder.com/discuss/81814 
+
+ 
+
+ 
+ 2018英国留学生 https://www.nowcoder.com/discuss/84901 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 澳洲 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 土澳留学生春招国企面经（技术前端） https://www.nowcoder.com/discuss/81085 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 【腾讯+阿里+唯品会+拼多多】 https://www.nowcoder.com/discuss/81429 
+ 
+
+ 澳洲留学生银联技术岗暑期实习 https://www.nowcoder.com/discuss/83991 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 
+
+ 
+
+ 
+ 
+ 亚洲 
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 【日本留学生】渣渣硕算法面经：华为，链家，头条，阿里，快手 https://www.nowcoder.com/discuss/81397 
+ 
+
+ 
+ 
+ ***留学生腾讯面经： https://www.nowcoder.com/discuss/83411 
+ 
+
+ 
+ 【日本留学生】渣硕视觉算法面经：华为，搜狗, 大疆 https://www.nowcoder.com/discuss/84919 
+
+ 
+
+ 
+
+ 
+ 
+
+ 
+
+ 
+ 
+ 欧洲 
+ 
+
+ 
+
+ 
+ 
+
+ 
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 法国工程师- 链家- 微博面经 https://www.nowcoder.com/discuss/81619 
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 法国留学生春招 https://www.nowcoder.com/discuss/83793 
+
+ 
+
+ 
+ 法国渣硕 https://www.nowcoder.com/discuss/84862 
+
+ 
+
+ 
+
+ 
+
+ 
+ 
+ 
+ 
+ 意大利留学面经 https://www.nowcoder.com/discuss/84899
+
+---
+
+## 结束春招实习！感谢牛客！
+
+来源：牛客网 ｜ 类型：面经 ｜ 发布：2018-05-23 ｜ [原文链接](https://www.nowcoder.com/discuss/353154381350641664)
+
+哇 我现在真的是 微博都卸载了 天天刷牛客 春招实习终于算是完事儿了啦 目前拿了携程金融 华为2012实验室 腾讯WXG 还有一家深圳创业公司的offer 均是算法岗 一路过来真的是非常感谢牛客上大佬们的无私分享了 尤其是很多算法岗的面经 真的给了我很多查漏补缺的机会 非常感谢牛客上的小伙伴们！ 等我回去整理一下发个面经 希望能帮到有需要的朋友（我腾讯面的比较晚… 昨天才拿到offer 所以现在发面经好像有点晚了… 不过腾讯开始补录啦 有意向的小伙伴记得官网补录～
 
 ---
 
